@@ -1,0 +1,765 @@
+<!doctype html>
+<html lang="en"><head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- CSRF Token -->
+    
+    
+    
+    
+    
+
+    <title>SwitchON Portal | Training</title>
+    <link rel="icon" type="image/png" sizes="512x512" href="../assets/favicon.png">
+    <meta name="theme-color" content="#127f6c">
+
+    <!-- Scripts and Styles -->
+    <link rel="preload" as="style" href="../assets/build/assets/app-De9oxGou.css"><link rel="preload" as="style" href="../assets/build/assets/portal-DaC6meWH.css"><link rel="stylesheet" href="../assets/build/assets/app-De9oxGou.css"><link rel="stylesheet" href="../assets/build/assets/portal-DaC6meWH.css">
+
+    <!-- Fonts -->
+    
+    
+
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+    
+    
+    
+        
+<!-- Livewire Styles -->
+<style>/* Make clicks pass-through */
+
+    #nprogress {
+      pointer-events: none;
+    }
+
+    #nprogress .bar {
+      background: var(--livewire-progress-bar-color, #29d);
+
+      position: fixed;
+      z-index: 1031;
+      top: 0;
+      left: 0;
+
+      width: 100%;
+      height: 2px;
+    }
+
+    /* Fancy blur effect */
+    #nprogress .peg {
+      display: block;
+      position: absolute;
+      right: 0px;
+      width: 100px;
+      height: 100%;
+      box-shadow: 0 0 10px var(--livewire-progress-bar-color, #29d), 0 0 5px var(--livewire-progress-bar-color, #29d);
+      opacity: 1.0;
+
+      -webkit-transform: rotate(3deg) translate(0px, -4px);
+          -ms-transform: rotate(3deg) translate(0px, -4px);
+              transform: rotate(3deg) translate(0px, -4px);
+    }
+
+    /* Remove these to get rid of the spinner */
+    #nprogress .spinner {
+      display: block;
+      position: fixed;
+      z-index: 1031;
+      top: 15px;
+      right: 15px;
+    }
+
+    #nprogress .spinner-icon {
+      width: 18px;
+      height: 18px;
+      box-sizing: border-box;
+
+      border: solid 2px transparent;
+      border-top-color: var(--livewire-progress-bar-color, #29d);
+      border-left-color: var(--livewire-progress-bar-color, #29d);
+      border-radius: 50%;
+
+      -webkit-animation: nprogress-spinner 400ms linear infinite;
+              animation: nprogress-spinner 400ms linear infinite;
+    }
+
+    .nprogress-custom-parent {
+      overflow: hidden;
+      position: relative;
+    }
+
+    .nprogress-custom-parent #nprogress .spinner,
+    .nprogress-custom-parent #nprogress .bar {
+      position: absolute;
+    }
+
+    @-webkit-keyframes nprogress-spinner {
+      0%   { -webkit-transform: rotate(0deg); }
+      100% { -webkit-transform: rotate(360deg); }
+    }
+    @keyframes nprogress-spinner {
+      0%   { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+    </style><style type="text/css">
+.vue-modal-resizer {
+  display: block;
+  overflow: hidden;
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  right: 0;
+  bottom: 0;
+  z-index: 9999999;
+  background: transparent;
+  cursor: se-resize;
+}
+.vue-modal-resizer::after {
+  display: block;
+  position: absolute;
+  content: '';
+  background: transparent;
+  left: 0;
+  top: 0;
+  width: 0;
+  height: 0;
+  border-bottom: 10px solid #ddd;
+  border-left: 10px solid transparent;
+}
+.vue-modal-resizer.clicked::after {
+  border-bottom: 10px solid #369be9;
+}
+</style><style type="text/css">
+.v--modal-block-scroll {
+  overflow: hidden;
+  width: 100vw;
+}
+.v--modal-overlay {
+  position: fixed;
+  box-sizing: border-box;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.2);
+  z-index: 999;
+  opacity: 1;
+}
+.v--modal-overlay.scrollable {
+  height: 100%;
+  min-height: 100vh;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+}
+.v--modal-overlay .v--modal-background-click {
+  width: 100%;
+  min-height: 100%;
+  height: auto;
+}
+.v--modal-overlay .v--modal-box {
+  position: relative;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+.v--modal-overlay.scrollable .v--modal-box {
+  margin-bottom: 2px;
+}
+.v--modal {
+  background-color: white;
+  text-align: left;
+  border-radius: 3px;
+  box-shadow: 0 20px 60px -2px rgba(27, 33, 58, 0.4);
+  padding: 0;
+}
+.v--modal.v--modal-fullscreen {
+  width: 100vw;
+  height: 100vh;
+  margin: 0;
+  left: 0;
+  top: 0;
+}
+.v--modal-top-right {
+  display: block;
+  position: absolute;
+  right: 0;
+  top: 0;
+}
+.overlay-fade-enter-active,
+.overlay-fade-leave-active {
+  transition: all 0.2s;
+}
+.overlay-fade-enter,
+.overlay-fade-leave-active {
+  opacity: 0;
+}
+.nice-modal-fade-enter-active,
+.nice-modal-fade-leave-active {
+  transition: all 0.4s;
+}
+.nice-modal-fade-enter,
+.nice-modal-fade-leave-active {
+  opacity: 0;
+  transform: translateY(-20px);
+}
+</style><style type="text/css">
+.vue-dialog div {
+  box-sizing: border-box;
+}
+.vue-dialog .dialog-flex {
+  width: 100%;
+  height: 100%;
+}
+.vue-dialog .dialog-content {
+  flex: 1 0 auto;
+  width: 100%;
+  padding: 15px;
+  font-size: 14px;
+}
+.vue-dialog .dialog-c-title {
+  font-weight: 600;
+  padding-bottom: 15px;
+}
+.vue-dialog .dialog-c-text {
+}
+.vue-dialog .vue-dialog-buttons {
+  display: flex;
+  flex: 0 1 auto;
+  width: 100%;
+  border-top: 1px solid #eee;
+}
+.vue-dialog .vue-dialog-buttons-none {
+  width: 100%;
+  padding-bottom: 15px;
+}
+.vue-dialog-button {
+  font-size: 12px !important;
+  background: transparent;
+  padding: 0;
+  margin: 0;
+  border: 0;
+  cursor: pointer;
+  box-sizing: border-box;
+  line-height: 40px;
+  height: 40px;
+  color: inherit;
+  font: inherit;
+  outline: none;
+}
+.vue-dialog-button:hover {
+  background: rgba(0, 0, 0, 0.01);
+}
+.vue-dialog-button:active {
+  background: rgba(0, 0, 0, 0.025);
+}
+.vue-dialog-button:not(:first-of-type) {
+  border-left: 1px solid #eee;
+}
+</style><style type="text/css">a[data-v-82963a40]{cursor:pointer}</style><link rel="stylesheet" href="../assets/demo.css"></head>
+<body class="portal-information-training demo-mode"><aside class="demo-mode-banner"><span>Interactive demo · Changes are not saved</span><a href="../index.html">All screens</a></aside>
+<noscript>
+    <style type="text/css">
+        #app {display:none;}
+        #no-js {height: 100vh; width: 100vw; display: flex; justify-content: center; align-items: center;}
+    </style>
+    <div id="no-js">
+        SwitchON Portal requires JavaScript to be enabled in your browser to use it.
+    </div>
+</noscript>
+<div id="app">
+    <div class="nav-container">
+    <div class="global-notification w-100">
+            </div>
+
+    <div class="nav-accent">
+
+    </div>
+    <nav class="navbar navbar-expand-md navbar-gray shadow-sm d-flex flex-column">
+        <div class="d-flex justify-content-between w-100">
+            <div class="d-flex align-items-center">
+                <div class="sidebar-toggle-burger">
+    <a class="navbar-brand demo-disabled-link" href="#" aria-disabled="true">
+        <img src="../assets/images/switchon-icon.png" class="logo img-fluid" alt="SwitchON Portal">
+        <span style="display: none;">SwitchON Portal</span>
+    </a>
+    <button type="button" class="opened" aria-label="Toggle navigation" aria-controls="portal-side-navigation" :aria-expanded="opened.toString()" aria-expanded="true">
+        <i class="fas fa-chevron-left" aria-hidden="true"></i>
+        <i class="fas fa-chevron-right" aria-hidden="true" style="display: none;"></i>
+    </button>
+</div>
+            </div>
+                            <div class="navbar-right d-flex align-items-center">
+                                                            
+                    <div class="account d-flex align-items-center">
+                        <div class="name d-flex flex-column mr-2">
+                            <span class="text-white name text-right">Admin User</span>
+                            <span class="text-white account text-right">
+                                <span></span>
+                                - Developer</span>
+                        </div>
+                        <div class="rounded-circle" style="width: 30px; height: 30px; background: rgb(255, 255, 255);">
+                            <img class="img-fluid rounded-circle demo-remote-image">
+                        </div>
+                    </div>
+                </div>
+                    </div>
+    </nav>
+</div>
+    <main class="d-flex">
+                    <div class="d-flex">
+    <button class="sidebar-scrim is-visible" type="button" aria-label="Close navigation"></button>
+    <aside id="portal-side-navigation" class="side-nav d-flex flex-column justify-content-between ">
+        <div>
+    <ul>
+                    <li>
+                <a href="002-report.html" class="">
+                    <i class="fal fa-file-alt" aria-hidden="true"></i>
+                    <span>
+                        Reports
+                    </span>
+                </a>
+            </li>
+        
+                    <li>
+                <a href="003-import.html" class="">
+                    <i class="fal fa-file-import" aria-hidden="true"></i>
+                    <span>
+                        Imports
+                    </span>
+                </a>
+            </li>
+        
+                    <li>
+                <a href="004-analytics.html" class="">
+                    <i class="fal fa-chart-pie" aria-hidden="true"></i>
+                    <span>
+                        Analytics
+                    </span>
+                </a>
+            </li>
+        
+                    <li>
+                <a href="001-video.html" class="">
+                    <i class="fal fa-play-circle" aria-hidden="true"></i>
+                    <span>
+                        Videos
+                    </span>
+                </a>
+            </li>
+        
+                    <li>
+                <a href="005-location.html" class="">
+                    <i class="fal fa-map-marker-alt" aria-hidden="true"></i>
+                    <span>
+                        Locations
+                    </span>
+                </a>
+            </li>
+        
+        
+        
+        <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]-->
+                    <li>
+                <a href="006-account.html" class="">
+                    <i class="fal fa-users" aria-hidden="true"></i>
+                    <span>
+                        Accounts
+                    </span>
+                </a>
+            </li>
+        
+                    <li>
+                <a href="007-technician.html" class="">
+                    <i class="fal fa-user-cog" aria-hidden="true"></i>
+                    <span>
+                        Technicians
+                    </span>
+                </a>
+            </li>
+        
+        <li>
+            <a href="008-information-faq.html" class="">
+                <i class="fal fa-comments" aria-hidden="true"></i>
+                <span>
+                    FAQ
+                </span>
+            </a>
+        </li>
+
+        <li>
+            <a href="009-information-training.html" class="is-active">
+                <i class="fal fa-book-reader" aria-hidden="true"></i>
+                <span>
+                    Training
+                </span>
+            </a>
+        </li>
+
+                    <li>
+                <a href="010-support.html" class="">
+                    <i class="fal fa-headset" aria-hidden="true"></i>
+                    <span>
+                        Support
+                    </span>
+                </a>
+            </li>
+                            <li>
+                <a href="011-support-technical.html" class="">
+                    <i class="fal fa-life-ring" aria-hidden="true"></i>
+                    <span>
+                        Technical Support
+                    </span>
+                </a>
+            </li>
+            </ul>
+            <!--[if BLOCK]><![endif]-->            <ul>
+                <li>
+                    <span>
+                        Onboarding
+                    </span>
+                </li>
+                <!--[if BLOCK]><![endif]-->                    <li>
+                        <a href="012-onboarding-account-creation.html">
+                            <i class="fal fa-map-marked-alt" aria-hidden="true"></i>
+                            <span>
+                                New Location
+                            </span>
+                        </a>
+                    </li>
+                <!--[if ENDBLOCK]><![endif]-->                                    <li>
+                        <a href="013-email.html">
+                            <i class="fal fa-envelope" aria-hidden="true"></i>
+                            <span>
+                                Update Emails
+                            </span>
+                        </a>
+                    </li>
+                
+                <!--[if BLOCK]><![endif]-->                    <li>
+                        <a href="014-onboarding-emails.html">
+                            <i class="fal fa-envelope-open-text" aria-hidden="true"></i>
+                            <span>
+                                Preview Emails
+                            </span>
+                        </a>
+                    </li>
+                <!--[if ENDBLOCK]><![endif]-->            </ul>
+        <!--[if ENDBLOCK]><![endif]-->        
+
+    <ul>
+
+                    <li>
+                <span>
+                    Tools
+                </span>
+            </li>
+        
+                    <li>
+                <a href="015-ip-ignore.html" class="">
+                    <i class="fal fa-ban" aria-hidden="true"></i>
+                    <span>
+                        Analytics Ip Ignore list
+                    </span>
+                </a>
+            </li>
+                            <li>
+                <a target="_blank" href="#" rel="noopener noreferrer" aria-disabled="true" class="demo-disabled-link">
+                    <i class="fal fa-tachometer-alt" aria-hidden="true"></i>
+                    <span>
+                        Monitoring
+                    </span>
+                </a>
+            </li>
+        
+        <!--[if BLOCK]><![endif]-->            <li>
+                <a href="016-firewall.html" class="">
+                    <i class="fal fa-shield-alt" aria-hidden="true"></i>
+                    <span>
+                        WAF
+                    </span>
+                </a>
+            </li>
+        <!--[if ENDBLOCK]><![endif]-->
+        <!--[if BLOCK]><![endif]-->            <li>
+                <span>
+                    Developer Tools
+                </span>
+            </li>
+            <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]-->            <!--[if BLOCK]><![endif]-->                <li>
+                    <a href="#" aria-disabled="true" class="demo-disabled-link">
+                        <i class="fal fa-sync-alt" aria-hidden="true"></i>
+                        <span>
+                            Horizon
+                        </span>
+                    </a>
+                </li>
+            <!--[if ENDBLOCK]><![endif]-->            <li>
+                <a href="#" aria-disabled="true" class="demo-disabled-link">
+                    <i class="fal fa-book-open" aria-hidden="true"></i>
+                    <span>
+                        Documentation
+                    </span>
+                </a>
+            </li>
+            <li>
+                <a href="017-debug-ocr.html" class="">
+                    <i class="fal fa-search" aria-hidden="true"></i>
+                    <span>
+                        OCR Logging
+                    </span>
+                </a>
+            </li>
+        <!--[if ENDBLOCK]><![endif]-->        <li>
+            <span>
+                My Account
+            </span>
+        </li>
+        <li>
+            <a href="018-settings.html" class="">
+                <i class="fal fa-sliders-h" aria-hidden="true"></i>
+                <span>
+                    Settings
+                </span>
+            </a>
+        </li>
+        <li>
+            <a href="#" aria-disabled="true" class="demo-disabled-link">
+                <i class="fal fa-door-open" aria-hidden="true"></i>
+                <span>
+                    Logout
+                </span>
+            </a>
+        </li>
+    </ul>
+    <form id="logout-form" action="#" method="get" style="display: none;" data-demo-form="true">
+            </form>
+</div>
+
+    </aside>
+    <div class="sidebar-toggler">
+        <button>
+            <i class="fal fa-chevron-right" style="display: none;"></i>
+            <i class="fal fa-chevron-left"></i>
+        </button>
+    </div>
+</div>
+                <div class="container-fluid overflow-x-scroll">
+            <div class="row">
+
+                <div class="col-md-12 pt-3 pb-1 d-flex justify-content-between">
+
+                    <nav aria-label="breadcrumb" class="d-flex align-items-center">
+                        <h1 class="page-title">Training</h1>
+                    </nav>
+                                    </div>
+            </div>
+            <div class="row">
+                <div class="container-fluid">
+                    <div class="row">
+                        <div class="col-md-12">
+                                                        <h3></h3>
+                        </div>
+                    </div>
+                </div>
+                            <div class="col-md-12 mt-4">
+            <h2>Operator Manual - AU SwitchON</h2>
+
+            <p>Click the button below to view the Operator Manual</p>
+            <a class="btn btn-switchon-green text-white mb-5 demo-disabled-link" target="_blank" href="#" aria-disabled="true">
+                View Operator Manual
+            </a>
+        </div>
+    
+            <div class="col-md-12 mt-4">
+            <h2>Operator Manual - NZ SwitchON</h2>
+
+            <p>Click the button below to view the Operator Manual</p>
+            <a class="btn btn-switchon-green text-white mb-5 demo-disabled-link" target="_blank" href="#" aria-disabled="true">
+                View Operator Manual
+            </a>
+        </div>
+        <div class="col-md-12">
+        <div class="row">
+            <div class="col-lg-6">
+                <h2 id="1"><a href="#1">About SwitchON Portal</a></h2>
+                <div class="demo-embed-placeholder" role="note">External content is not loaded in this static demo.</div>
+            </div>
+            <div class="col-lg-6">
+                <h2 id="1"><a href="#1">How to operate</a></h2>
+                <div class="demo-embed-placeholder" role="note">External content is not loaded in this static demo.</div>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-12">
+        <hr>
+        <h2 id="2"><a href="#2">Log Book Service - Good condition, no repairs required</a></h2>
+        <div class="row">
+            <div class="col-lg-6">
+                <div class="demo-embed-placeholder" role="note">External content is not loaded in this static demo.</div>
+            </div>
+            <div class="col-lg-6">
+                <div id="script2" class="card">
+                    <div class="card-header d-flex justify-content-between">
+                        <h4>Script - Log Book Service - Good condition, no repairs required</h4>
+                        <a class="btn btn-switchon-green text-white print-script" data-print="script2">Print Script</a>
+                    </div>
+                    <div class="card-body">
+                        <p>
+                            Hello <strong>Customer</strong>, This is <strong>name/technician</strong> from <strong>Franchise + Suburb</strong>
+                        </p>
+
+                        <p>
+                            We are completing the service and inspection on your vehicle today. The car is in very good
+                            condition, as we move under the vehicle the engine free from any oil leaks, front steering
+                            and suspension in in good condition with no worn components. Front brake pads and disc
+                            rotors have sufficient life remaining. Moving to the rear of the vehicle the driveline and
+                            under body is in good condition. Rear suspension on the vehicle is in good condition
+                            including shock absorbers and suspension bushes, the rear brakes have sufficient life. The
+                            tyres on the vehicle are wearing well and have been balanced as part of the service.
+                        </p>
+
+                        <p><strong>*to rear number plate*</strong></p>
+
+                        <p>We are still working on your vehicle and will be contact with you soon regarding collection.</p>
+                        <p><strong>Customer</strong>, thank you for choosing <strong>Franchise + Suburb</strong></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-12">
+        <hr>
+        <h2 id="3"><a href="#3">Log Book Service - Additional Repairs</a></h2>
+        <div class="row">
+            <div class="col-lg-6">
+                <div class="demo-embed-placeholder" role="note">External content is not loaded in this static demo.</div>
+            </div>
+            <div class="col-lg-6">
+                <div id="script3" class="card">
+                    <div class="card-header d-flex justify-content-between">
+                        <h4>Script - Log Book Service - Additional Repair</h4>
+                        <a class="btn btn-switchon-green text-white print-script" data-print="script3">Print Script</a>
+                    </div>
+                    <div class="card-body">
+                        <p>Hello <strong>Customer</strong>, This is name/technician from <strong>Franchise + Suburb</strong></p>
+
+                        <p>We are completing the service and inspection on your vehicle today and have a few items to
+                            bring to your attension. As we move under the vehicle you can see the oil leak from the rear
+                            main oil seal that requires attention. Moving across to the front steering and suspension we
+                            have located a split drive shaft boot and would suggest repair of this, shock absorbers and
+                            other components currently ok. Front brake pads and disc rotors have sufficient life
+                            remaining. Moving to the rear of the vehicle the driveline and under body is in good
+                            condition. The rear suspension on the vehicle is in good condition, however the rear brakes
+                            are low, as you can see the disc pad thickness is thinner than the backing plate so we now
+                            recommend replacement and a disc machine. The front tyres on the vehicle are wearing
+                            well, the rear tyres however are worn on the edges and require replacing, we also suggest a
+                            wheel alignment.</p>
+
+                        <p>*to rear number plate*</p>
+                        <p>We are still working on your vehicle and will be contact with you soon regarding the work
+                            required as outlined.</p>
+                        <p><strong>Customer</strong>, thank you for choosing <strong>Franchise + Suburb</strong></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-12">
+        <hr>
+        <h2 id="4"><a href="#4">Tyre and Alignment Completion Video</a></h2>
+        <div class="row">
+            <div class="col-lg-6">
+                <div class="demo-embed-placeholder" role="note">External content is not loaded in this static demo.</div>
+            </div>
+            <div class="col-lg-6">
+                <div id="script4" class="card">
+                    <div class="card-header d-flex justify-content-between">
+                        <h4>Script - Tyre and Alignment Completion Video</h4>
+                        <a class="btn btn-switchon-green text-white print-script" data-print="script4">Print Script</a>
+                    </div>
+                    <div class="card-body">
+                        <p>Hello <strong>Customer</strong>, This is name/technician from <strong>Franchise + Suburb</strong></p>
+
+                        <p>We are completing the 4 tyres and wheel alignment on your vehicle today, as you can see
+                            the tyres have been fitted, we now have our technician working on the wheel alignment
+                            (show the use of your technology and equipment). As part of todays services we have carried
+                            out a free brake and suspension inspection and all is in good condition. The vehicle will be
+                            completed and ready for collection in 30 minutes.</p>
+                        <p><strong>Customer</strong>, thank you for choosing <strong>Franchise + Suburb</strong></p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+    <div class="col-md-12">
+        <hr>
+        <h2 id="5"><a href="#5">Tyre Maintenance Check - Wheel Alignment Upsell</a></h2>
+        <div class="row">
+            <div class="col-lg-6">
+                <div class="demo-embed-placeholder" role="note">External content is not loaded in this static demo.</div>
+            </div>
+            <div class="col-lg-6">
+                <div id="script5" class="card">
+                    <div class="card-header d-flex justify-content-between">
+                        <h4>Script - Tyre Maintenance Check - Wheel Alignment Upsell</h4>
+                        <a class="btn btn-switchon-green text-white print-script" data-print="script5">Print Script</a>
+                    </div>
+                    <div class="card-body">
+                        <p>Hello <strong>Customer</strong>, This is name/technician from <strong>Franchise + Suburb</strong></p>
+
+                        <p>We are completing the free tyre maintenance check on your vehicle today, as you can see
+                            the tyres are wearing well, we are rotation and balancing the tyres and adjusting tyre
+                            pressures. We have also carried out a brake inspection on the vehicle, the front brakes have
+                            sufficient life and are in good condition. Moving to the rear of the vehicle the rear brakes are
+                            also in good condition. Your vehicle will be ready for collection in 15 minutes. (add if wheel
+                            alignment is required and recommend)</p>
+                        <p><strong>Customer</strong>, thank you for choosing <strong>Franchise + Suburb</strong></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+    <div class="col-md-12">
+        <hr>
+        <h2 id="6"><a href="#6">Tyre Inspection Upsell - Tyres Required</a></h2>
+        <div class="row">
+            <div class="col-lg-6">
+                <div class="demo-embed-placeholder" role="note">External content is not loaded in this static demo.</div>
+            </div>
+            <div class="col-lg-6">
+                <div id="script6" class="card">
+                    <div class="card-header d-flex justify-content-between">
+                        <h4>Script - Tyre Inspection Upsell - Tyres Required</h4>
+                        <a class="btn btn-switchon-green text-white print-script" data-print="script6">Print Script</a>
+                    </div>
+                    <div class="card-body">
+                        <p>Hello <strong>Customer</strong>, This is name/technician from <strong>Franchise + Suburb</strong></p>
+
+                        <p>We are performing the puncture repair to the left hand front tyre on the vehicle, as you can
+                            see the front tyres are low on the edges, the rear tyres are also low so we would suggest
+                            replacing the tyres and performing a wheel alignment. We have also checked your front and
+                            rear brakes and suspension and everything is in good condition. We will be in contact with
+                            you shortly to discuss tyre options and promotions.</p>
+                        <p><strong>Customer</strong>, thank you for choosing <strong>Franchise + Suburb</strong></p>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+            </div>
+        </div>
+    </main>
+</div>
+
+
+
+
+
+
+
+<script src="../assets/demo.js"></script></body></html>

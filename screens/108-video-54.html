@@ -1,0 +1,917 @@
+<!doctype html>
+<html lang="en"><head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- CSRF Token -->
+    
+    
+    
+    
+    
+
+    <title>SwitchON Portal | Video for Taylor Quinn</title>
+    <link rel="icon" type="image/png" sizes="512x512" href="../assets/favicon.png">
+    <meta name="theme-color" content="#127f6c">
+
+    <!-- Scripts and Styles -->
+    <link rel="preload" as="style" href="../assets/build/assets/app-De9oxGou.css"><link rel="preload" as="style" href="../assets/build/assets/portal-DaC6meWH.css"><link rel="stylesheet" href="../assets/build/assets/app-De9oxGou.css"><link rel="stylesheet" href="../assets/build/assets/portal-DaC6meWH.css">
+
+    <!-- Fonts -->
+    
+    
+
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+    
+    
+    
+        
+<!-- Livewire Styles -->
+<style>/* Make clicks pass-through */
+
+    #nprogress {
+      pointer-events: none;
+    }
+
+    #nprogress .bar {
+      background: var(--livewire-progress-bar-color, #29d);
+
+      position: fixed;
+      z-index: 1031;
+      top: 0;
+      left: 0;
+
+      width: 100%;
+      height: 2px;
+    }
+
+    /* Fancy blur effect */
+    #nprogress .peg {
+      display: block;
+      position: absolute;
+      right: 0px;
+      width: 100px;
+      height: 100%;
+      box-shadow: 0 0 10px var(--livewire-progress-bar-color, #29d), 0 0 5px var(--livewire-progress-bar-color, #29d);
+      opacity: 1.0;
+
+      -webkit-transform: rotate(3deg) translate(0px, -4px);
+          -ms-transform: rotate(3deg) translate(0px, -4px);
+              transform: rotate(3deg) translate(0px, -4px);
+    }
+
+    /* Remove these to get rid of the spinner */
+    #nprogress .spinner {
+      display: block;
+      position: fixed;
+      z-index: 1031;
+      top: 15px;
+      right: 15px;
+    }
+
+    #nprogress .spinner-icon {
+      width: 18px;
+      height: 18px;
+      box-sizing: border-box;
+
+      border: solid 2px transparent;
+      border-top-color: var(--livewire-progress-bar-color, #29d);
+      border-left-color: var(--livewire-progress-bar-color, #29d);
+      border-radius: 50%;
+
+      -webkit-animation: nprogress-spinner 400ms linear infinite;
+              animation: nprogress-spinner 400ms linear infinite;
+    }
+
+    .nprogress-custom-parent {
+      overflow: hidden;
+      position: relative;
+    }
+
+    .nprogress-custom-parent #nprogress .spinner,
+    .nprogress-custom-parent #nprogress .bar {
+      position: absolute;
+    }
+
+    @-webkit-keyframes nprogress-spinner {
+      0%   { -webkit-transform: rotate(0deg); }
+      100% { -webkit-transform: rotate(360deg); }
+    }
+    @keyframes nprogress-spinner {
+      0%   { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+    </style><style type="text/css">
+.vue-modal-resizer {
+  display: block;
+  overflow: hidden;
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  right: 0;
+  bottom: 0;
+  z-index: 9999999;
+  background: transparent;
+  cursor: se-resize;
+}
+.vue-modal-resizer::after {
+  display: block;
+  position: absolute;
+  content: '';
+  background: transparent;
+  left: 0;
+  top: 0;
+  width: 0;
+  height: 0;
+  border-bottom: 10px solid #ddd;
+  border-left: 10px solid transparent;
+}
+.vue-modal-resizer.clicked::after {
+  border-bottom: 10px solid #369be9;
+}
+</style><style type="text/css">
+.v--modal-block-scroll {
+  overflow: hidden;
+  width: 100vw;
+}
+.v--modal-overlay {
+  position: fixed;
+  box-sizing: border-box;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.2);
+  z-index: 999;
+  opacity: 1;
+}
+.v--modal-overlay.scrollable {
+  height: 100%;
+  min-height: 100vh;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+}
+.v--modal-overlay .v--modal-background-click {
+  width: 100%;
+  min-height: 100%;
+  height: auto;
+}
+.v--modal-overlay .v--modal-box {
+  position: relative;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+.v--modal-overlay.scrollable .v--modal-box {
+  margin-bottom: 2px;
+}
+.v--modal {
+  background-color: white;
+  text-align: left;
+  border-radius: 3px;
+  box-shadow: 0 20px 60px -2px rgba(27, 33, 58, 0.4);
+  padding: 0;
+}
+.v--modal.v--modal-fullscreen {
+  width: 100vw;
+  height: 100vh;
+  margin: 0;
+  left: 0;
+  top: 0;
+}
+.v--modal-top-right {
+  display: block;
+  position: absolute;
+  right: 0;
+  top: 0;
+}
+.overlay-fade-enter-active,
+.overlay-fade-leave-active {
+  transition: all 0.2s;
+}
+.overlay-fade-enter,
+.overlay-fade-leave-active {
+  opacity: 0;
+}
+.nice-modal-fade-enter-active,
+.nice-modal-fade-leave-active {
+  transition: all 0.4s;
+}
+.nice-modal-fade-enter,
+.nice-modal-fade-leave-active {
+  opacity: 0;
+  transform: translateY(-20px);
+}
+</style><style type="text/css">
+.vue-dialog div {
+  box-sizing: border-box;
+}
+.vue-dialog .dialog-flex {
+  width: 100%;
+  height: 100%;
+}
+.vue-dialog .dialog-content {
+  flex: 1 0 auto;
+  width: 100%;
+  padding: 15px;
+  font-size: 14px;
+}
+.vue-dialog .dialog-c-title {
+  font-weight: 600;
+  padding-bottom: 15px;
+}
+.vue-dialog .dialog-c-text {
+}
+.vue-dialog .vue-dialog-buttons {
+  display: flex;
+  flex: 0 1 auto;
+  width: 100%;
+  border-top: 1px solid #eee;
+}
+.vue-dialog .vue-dialog-buttons-none {
+  width: 100%;
+  padding-bottom: 15px;
+}
+.vue-dialog-button {
+  font-size: 12px !important;
+  background: transparent;
+  padding: 0;
+  margin: 0;
+  border: 0;
+  cursor: pointer;
+  box-sizing: border-box;
+  line-height: 40px;
+  height: 40px;
+  color: inherit;
+  font: inherit;
+  outline: none;
+}
+.vue-dialog-button:hover {
+  background: rgba(0, 0, 0, 0.01);
+}
+.vue-dialog-button:active {
+  background: rgba(0, 0, 0, 0.025);
+}
+.vue-dialog-button:not(:first-of-type) {
+  border-left: 1px solid #eee;
+}
+</style><style type="text/css">a[data-v-82963a40]{cursor:pointer}</style><link rel="stylesheet" href="../assets/demo.css"></head>
+<body class="portal-video-edit demo-mode demo-video-detail"><aside class="demo-mode-banner"><span>Interactive demo · Changes are not saved</span><a href="../index.html">All screens</a></aside>
+<noscript>
+    <style type="text/css">
+        #app {display:none;}
+        #no-js {height: 100vh; width: 100vw; display: flex; justify-content: center; align-items: center;}
+    </style>
+    <div id="no-js">
+        SwitchON Portal requires JavaScript to be enabled in your browser to use it.
+    </div>
+</noscript>
+<div id="app">
+    <div class="nav-container">
+    <div class="global-notification w-100">
+            </div>
+
+    <div class="nav-accent">
+
+    </div>
+    <nav class="navbar navbar-expand-md navbar-gray shadow-sm d-flex flex-column">
+        <div class="d-flex justify-content-between w-100">
+            <div class="d-flex align-items-center">
+                <div class="sidebar-toggle-burger">
+    <a class="navbar-brand demo-disabled-link" href="#" aria-disabled="true">
+        <img src="../assets/images/switchon-icon.png" class="logo img-fluid" alt="SwitchON Portal">
+        <span style="display: none;">SwitchON Portal</span>
+    </a>
+    <button type="button" class="opened" aria-label="Toggle navigation" aria-controls="portal-side-navigation" :aria-expanded="opened.toString()" aria-expanded="true">
+        <i class="fas fa-chevron-left" aria-hidden="true"></i>
+        <i class="fas fa-chevron-right" aria-hidden="true" style="display: none;"></i>
+    </button>
+</div>
+            </div>
+                            <div class="navbar-right d-flex align-items-center">
+                                                            
+                    <div class="account d-flex align-items-center">
+                        <div class="name d-flex flex-column mr-2">
+                            <span class="text-white name text-right">Admin User</span>
+                            <span class="text-white account text-right">
+                                <span></span>
+                                - Developer</span>
+                        </div>
+                        <div class="rounded-circle" style="width: 30px; height: 30px; background: rgb(255, 255, 255);">
+                            <img class="img-fluid rounded-circle demo-remote-image">
+                        </div>
+                    </div>
+                </div>
+                    </div>
+    </nav>
+</div>
+    <main class="d-flex">
+                    <div class="d-flex">
+    <button class="sidebar-scrim is-visible" type="button" aria-label="Close navigation"></button>
+    <aside id="portal-side-navigation" class="side-nav d-flex flex-column justify-content-between ">
+        <div>
+    <ul>
+                    <li>
+                <a href="002-report.html" class="">
+                    <i class="fal fa-file-alt" aria-hidden="true"></i>
+                    <span>
+                        Reports
+                    </span>
+                </a>
+            </li>
+        
+                    <li>
+                <a href="003-import.html" class="">
+                    <i class="fal fa-file-import" aria-hidden="true"></i>
+                    <span>
+                        Imports
+                    </span>
+                </a>
+            </li>
+        
+                    <li>
+                <a href="004-analytics.html" class="">
+                    <i class="fal fa-chart-pie" aria-hidden="true"></i>
+                    <span>
+                        Analytics
+                    </span>
+                </a>
+            </li>
+        
+                    <li>
+                <a href="001-video.html" class="is-active">
+                    <i class="fal fa-play-circle" aria-hidden="true"></i>
+                    <span>
+                        Videos
+                    </span>
+                </a>
+            </li>
+        
+                    <li>
+                <a href="005-location.html" class="">
+                    <i class="fal fa-map-marker-alt" aria-hidden="true"></i>
+                    <span>
+                        Locations
+                    </span>
+                </a>
+            </li>
+        
+        
+        
+        <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]-->
+                    <li>
+                <a href="006-account.html" class="">
+                    <i class="fal fa-users" aria-hidden="true"></i>
+                    <span>
+                        Accounts
+                    </span>
+                </a>
+            </li>
+        
+                    <li>
+                <a href="007-technician.html" class="">
+                    <i class="fal fa-user-cog" aria-hidden="true"></i>
+                    <span>
+                        Technicians
+                    </span>
+                </a>
+            </li>
+        
+        <li>
+            <a href="008-information-faq.html" class="">
+                <i class="fal fa-comments" aria-hidden="true"></i>
+                <span>
+                    FAQ
+                </span>
+            </a>
+        </li>
+
+        <li>
+            <a href="009-information-training.html" class="">
+                <i class="fal fa-book-reader" aria-hidden="true"></i>
+                <span>
+                    Training
+                </span>
+            </a>
+        </li>
+
+                    <li>
+                <a href="010-support.html" class="">
+                    <i class="fal fa-headset" aria-hidden="true"></i>
+                    <span>
+                        Support
+                    </span>
+                </a>
+            </li>
+                            <li>
+                <a href="011-support-technical.html" class="">
+                    <i class="fal fa-life-ring" aria-hidden="true"></i>
+                    <span>
+                        Technical Support
+                    </span>
+                </a>
+            </li>
+            </ul>
+            <!--[if BLOCK]><![endif]-->            <ul>
+                <li>
+                    <span>
+                        Onboarding
+                    </span>
+                </li>
+                <!--[if BLOCK]><![endif]-->                    <li>
+                        <a href="012-onboarding-account-creation.html">
+                            <i class="fal fa-map-marked-alt" aria-hidden="true"></i>
+                            <span>
+                                New Location
+                            </span>
+                        </a>
+                    </li>
+                <!--[if ENDBLOCK]><![endif]-->                                    <li>
+                        <a href="013-email.html">
+                            <i class="fal fa-envelope" aria-hidden="true"></i>
+                            <span>
+                                Update Emails
+                            </span>
+                        </a>
+                    </li>
+                
+                <!--[if BLOCK]><![endif]-->                    <li>
+                        <a href="014-onboarding-emails.html">
+                            <i class="fal fa-envelope-open-text" aria-hidden="true"></i>
+                            <span>
+                                Preview Emails
+                            </span>
+                        </a>
+                    </li>
+                <!--[if ENDBLOCK]><![endif]-->            </ul>
+        <!--[if ENDBLOCK]><![endif]-->        
+
+    <ul>
+
+                    <li>
+                <span>
+                    Tools
+                </span>
+            </li>
+        
+                    <li>
+                <a href="015-ip-ignore.html" class="">
+                    <i class="fal fa-ban" aria-hidden="true"></i>
+                    <span>
+                        Analytics Ip Ignore list
+                    </span>
+                </a>
+            </li>
+                            <li>
+                <a target="_blank" href="#" rel="noopener noreferrer" aria-disabled="true" class="demo-disabled-link">
+                    <i class="fal fa-tachometer-alt" aria-hidden="true"></i>
+                    <span>
+                        Monitoring
+                    </span>
+                </a>
+            </li>
+        
+        <!--[if BLOCK]><![endif]-->            <li>
+                <a href="016-firewall.html" class="">
+                    <i class="fal fa-shield-alt" aria-hidden="true"></i>
+                    <span>
+                        WAF
+                    </span>
+                </a>
+            </li>
+        <!--[if ENDBLOCK]><![endif]-->
+        <!--[if BLOCK]><![endif]-->            <li>
+                <span>
+                    Developer Tools
+                </span>
+            </li>
+            <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]-->            <!--[if BLOCK]><![endif]-->                <li>
+                    <a href="#" aria-disabled="true" class="demo-disabled-link">
+                        <i class="fal fa-sync-alt" aria-hidden="true"></i>
+                        <span>
+                            Horizon
+                        </span>
+                    </a>
+                </li>
+            <!--[if ENDBLOCK]><![endif]-->            <li>
+                <a href="#" aria-disabled="true" class="demo-disabled-link">
+                    <i class="fal fa-book-open" aria-hidden="true"></i>
+                    <span>
+                        Documentation
+                    </span>
+                </a>
+            </li>
+            <li>
+                <a href="017-debug-ocr.html" class="">
+                    <i class="fal fa-search" aria-hidden="true"></i>
+                    <span>
+                        OCR Logging
+                    </span>
+                </a>
+            </li>
+        <!--[if ENDBLOCK]><![endif]-->        <li>
+            <span>
+                My Account
+            </span>
+        </li>
+        <li>
+            <a href="018-settings.html" class="">
+                <i class="fal fa-sliders-h" aria-hidden="true"></i>
+                <span>
+                    Settings
+                </span>
+            </a>
+        </li>
+        <li>
+            <a href="#" aria-disabled="true" class="demo-disabled-link">
+                <i class="fal fa-door-open" aria-hidden="true"></i>
+                <span>
+                    Logout
+                </span>
+            </a>
+        </li>
+    </ul>
+    <form id="logout-form" action="#" method="get" style="display: none;" data-demo-form="true">
+            </form>
+</div>
+
+    </aside>
+    <div class="sidebar-toggler">
+        <button>
+            <i class="fal fa-chevron-right" style="display: none;"></i>
+            <i class="fal fa-chevron-left"></i>
+        </button>
+    </div>
+</div>
+                <div class="container-fluid overflow-x-scroll">
+            <div class="row">
+
+                <div class="col-md-12 pt-3 pb-1 d-flex justify-content-between">
+
+                    <nav aria-label="breadcrumb" class="d-flex align-items-center">
+                        <h1 class="page-title">Video for Taylor Quinn</h1>
+                    </nav>
+                        <div id="vue" class="actions d-flex align-items-center"><a href="#" class="btn btn-md btn-danger text-white float-right display-table demo-disabled-link" aria-disabled="true">
+                Delete Video
+                <i class="fas fa-trash-alt ml-2"></i></a> <button data-v-ccde19b4="" type="submit" class="btn btn-switchon-green text-white ml-1"><span data-v-ccde19b4="">Resend to customer</span><!----></button> <a href="#" class="btn btn-md btn-primary text-white float-right display-table ml-1 demo-disabled-link" aria-disabled="true">
+                Send High View Event
+                <i class="fas fa-bullhorn ml-2"></i></a>  <a href="#" class="btn btn-danger ml-1 demo-disabled-link" aria-disabled="true">Force
+                send to
+                transcoder</a> <a href="#" class="btn btn-danger ml-1 demo-disabled-link" aria-disabled="true">Force
+                Transcribe</a></div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="container-fluid">
+                    <div class="row">
+                        <div class="col-md-12">
+                                                        <h3></h3>
+                        </div>
+                    </div>
+                </div>
+                    <div class="col-md-12">
+    <div class="row">
+        <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]-->        <div class="col-md-12 pb-3">
+            <div class="card">
+                <div class="card-header">
+                    <div class="d-flex justify-content-between">
+                        <h3>
+                            Video Details
+                        </h3>
+                        <a href="#" class="btn btn-dark ml-1 text-white">
+                            <i class="far fa-pen"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="card-body">
+                    <form action="#" method="get" data-demo-form="true">
+                        <dl class="data-content">
+                            <div class="data-item">
+                                <dt>Email</dt>
+                                <dd id="emailInput" style="display: none;">
+                                    <div class="form-group">
+                                        <label for="email" class="sr-only">Email Address</label>
+                                        <small id="emailHelp" class="form-text text-muted">The customers
+                                            email
+                                            address</small>
+                                        <input name="email" type="email" class="form-control" id="email" aria-describedby="emailHelp" placeholder="Enter email">
+                                        <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]-->
+                                    </div>
+                                </dd>
+                                <dd id="emailDisplay">demo-user@example.test</dd>
+                            </div>
+                            <div class="data-item">
+                                <dt>Mobile</dt>
+                                <dd id="mobileInput" style="display: none;">
+                                    <div class="form-group">
+                                        <label for="mobile" class="sr-only">Mobile Number</label>
+                                        <small id="mobileHelp" class="form-text text-muted">The customers mobile
+                                            number</small>
+                                        <input name="mobile" type="tel" class="form-control" id="mobile" aria-describedby="mobileHelp" placeholder="Enter Mobile">
+                                        <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]-->
+                                    </div>
+                                </dd>
+                                <dd id="mobileDisplay">+61400000053</dd>
+                            </div>
+                            <div class="data-item">
+                                <dt>Customer Name</dt>
+                                <dd id="customerNameInput" style="display: none;">
+                                    <div class="form-group">
+                                        <label for="customerName" class="sr-only">Customer Name</label>
+                                        <small id="customerNameHelp" class="form-text text-muted">The customers
+                                            name</small>
+                                        <input name="name" type="text" class="form-control" id="customerName" aria-describedby="customerNameHelp" placeholder="Enter Customer Name">
+                                        <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]-->
+                                    </div>
+                                </dd>
+                                <dd id="customerNameDisplay">Taylor Quinn</dd>
+                            </div>
+                            <div class="data-item">
+                                <dt>Registration</dt>
+                                <dd style="display: none;">
+                                    <div class="form-group">
+                                        <label for="registration" class="sr-only">Customer Registration</label>
+                                        <small id="registrationHelp" class="form-text text-muted">The customers vehicle
+                                            registration</small>
+                                        <input name="registration" type="text" class="form-control" id="registration" aria-describedby="registrationHelp" placeholder="Enter Customer Name">
+                                        <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]-->                                    </div>
+                                </dd>
+                                <dd>DEMO-0053</dd>
+                            </div>
+                            <div class="data-item">
+                                <!--[if BLOCK]><![endif]-->                                    <dt>Noise Reduction Enabled</dt>
+                                <!--[if ENDBLOCK]><![endif]-->                                <dd style="display: none;">
+                                    <!--[if BLOCK]><![endif]-->                                        <div class="form-group">
+                                            <label class="sr-only">Noise Reduction Enabled</label>
+                                            <small id="registrationHelp" class="form-text text-muted">Noise Reduction
+                                                Enabled</small>
+                                            <div class="form-group">
+    <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]-->    <div>
+        <select class=" form-control  " id="noise_reduction_enabled">
+            <option hidden="">Select a </option>
+            <!--[if BLOCK]><![endif]-->                <option value="">
+                    No
+                </option>
+                            <option value="1">
+                    Yes
+                </option>
+            <!--[if ENDBLOCK]><![endif]-->        </select>
+    </div>
+    <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]-->
+    <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]--></div>
+<style>
+    .choices__list--dropdown .choices__item--selectable,
+    .choices__list[aria-expanded] .choices__item--selectable {
+        padding-right: 0 !important;
+    }
+
+    label.mb-0 .form-group {
+        margin-bottom: 0 !important;
+    }
+</style>
+                                            <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]-->                                        </div>
+                                    <!--[if ENDBLOCK]><![endif]-->                                    <div class="form-group">
+                                        <button type="submit" class="btn btn-info">Update</button>
+                                    </div>
+                                </dd>
+                                <!--[if BLOCK]><![endif]-->                                    <dd>No</dd>
+                                <!--[if ENDBLOCK]><![endif]-->                            </div>
+
+                            <div class="data-item">
+                                <dt>Device Name</dt>
+                                <dd>SwitchON demo video 0053</dd>
+                            </div>
+                            <div class="data-item">
+                                <dt>App Version</dt>
+                                <dd>N/A</dd>
+                            </div>
+                            <div class="data-item">
+                                <dt>Created By</dt>
+                                <dd>
+                                    <a href="079-technician-12-videos.html">
+                                        Drew Bailey
+                                    </a>
+                                </dd>
+                            </div>
+                            <div class="data-item">
+                                <dt>Location</dt>
+                                <dd>
+                                    <a href="042-location-4-edit.html">
+                                        SwitchON Demo - Melbourne
+                                    </a>
+                                </dd>
+                            </div>
+                        </dl>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6 pb-3">
+            <div class="card mb-3">
+                <div class="card-body p-0">
+                    <div class="video-js-responsive-container vjs-hd d-flex">
+                        <video poster="../assets/images/car-repair-thumbnail-square.jpg" id="video-54" class="video-js h-100 w-100" controls="" preload="auto" data-setup="{}">
+                            <source src="../assets/images/car-repair.mp4" type="video/mp4">
+                            <p class="vjs-no-js">
+                                <a href="#" target="_blank" aria-disabled="true" class="demo-disabled-link">supports HTML5
+                                    video</a>
+                            </p>
+                        </video>
+                    </div>
+                </div>
+            </div>
+            <form action="#" method="get" data-demo-form="true">
+                                <div class="card">
+                    <div class="card-header">
+                        <h3>Video Notes</h3>
+                    </div>
+                    <div class="card-body">
+                        <div class="add_note">
+                            <textarea placeholder="Add note..." class="form-control mb-2" id="feedback-message" rows="3"></textarea>
+                            <button class="btn btn-switchon-green text-white d-block ml-auto" type="submit">
+                                Submit
+                            </button>
+                        </div>
+
+                        <div class="position-relative video_notes">
+                            <ul class="audit-logs">
+                                <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]-->                            </ul>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <div class="d-flex justify-content-center">
+                            <div>
+    <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]--></div>
+
+                        </div>
+                    </div>
+                </div>
+            </form>
+        </div>
+        <div class="col-md-6 pb-3">
+            <div class="card mb-3">
+                <div class="card-header">
+                    <h3>Audit Logs</h3>
+                </div>
+                <div class="card-body position-relative">
+                    <ul class="audit-logs">
+                        <!--[if BLOCK]><![endif]-->                            <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]-->
+                            <li class="created">
+                                <div class="audit-log d-flex created">
+    <time title="Saturday, 12 December 2026 04:46 PM" class="d-flex flex-column">
+        <span class="time">
+            04:46 PM
+        </span>
+    <span class="date">
+            12/12/26
+        </span>
+</time>
+<div class="activity-indicator d-flex">
+    <i class="fas fa-genderless"></i>
+</div>
+    <div class="details">
+        <p>
+            <span>The video DEMO-0053 was created</span> by <span>Unknown User</span>
+        </p>
+    </div>
+</div>
+                            </li>
+                                                    <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]-->
+                            <li class="video_shared">
+                                <div class="audit-log d-flex video_shared">
+    <time title="Tuesday, 08 December 2026 01:15 PM" class="d-flex flex-column">
+        <span class="time">
+            01:15 PM
+        </span>
+    <span class="date">
+            08/12/26
+        </span>
+</time>
+<div class="activity-indicator d-flex">
+    <i class="fas fa-genderless"></i>
+</div>
+    <div class="details">
+        <p>
+            <span>The video was shared to messenger</span>
+        </p>
+    </div>
+</div>
+                            </li>
+                                                    <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]-->
+                            <li class="sms_sent">
+                                <div class="audit-log d-flex sms_sent">
+    <time title="Tuesday, 08 December 2026 01:15 PM" class="d-flex flex-column">
+        <span class="time">
+            01:15 PM
+        </span>
+    <span class="date">
+            08/12/26
+        </span>
+</time>
+<div class="activity-indicator d-flex">
+    <i class="fas fa-genderless"></i>
+</div>
+    <div class="details">
+        <p>
+            <!--[if BLOCK]><![endif]-->                <span>An SMS for the video was sent to the customer</span>
+            <!--[if ENDBLOCK]><![endif]-->        </p>
+    </div>
+</div>
+                            </li>
+                        <!--[if ENDBLOCK]><![endif]-->                    </ul>
+                </div>
+            </div>
+            <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]-->            <!--[if BLOCK]><![endif]-->                <div class="card">
+                    <div class="card-header">
+                        <h3>Debug Information</h3>
+                    </div>
+                    <div class="card-body">
+                        <p>
+                            <strong>Temp Video</strong> - Will be checked if the video has successfully uploaded to S3 and
+                            crossed
+                            out if the video has been sent to the transcoding service or hasnt been received to S3(stuck on
+                            device)
+                        </p>
+                        <p>
+                            <strong>Raw Video</strong> - Will be checked if the video has been sent to the transcoding
+                            service
+                        </p>
+                        <p>
+                            <strong>Compressed Video</strong> - Will be checked if the video has been transcoded and sent
+                            back
+                            to
+                            the portal
+                        </p>
+                        <p>
+                            <strong>Compressed Audio</strong> - Will be checked if the video has been transcoded and sent
+                            back
+                            to
+                            the portal. Is the audio only version of the video.
+                        </p>
+                        <p>
+                            <strong>Compressed Noise Reduced Video</strong> - Will be checked if the video has been
+                            transcoded and sent
+                            back
+                            to
+                            the portal. Version of the video with reduced background
+                            noise.
+                        </p>
+                        <ul class="list-style-none">
+                            <!--[if BLOCK]><![endif]-->                                <li>
+                                    <a href="#" target="_blank" rel="noopener noreferrer" aria-disabled="true" class="demo-disabled-link">
+                                        <!--[if BLOCK]><![endif]-->                                            <i class="far fa-question-circle text-warning"></i>
+                                        <!--[if ENDBLOCK]><![endif]-->                                        <span>Temp Video</span>
+                                        <!--[if BLOCK]><![endif]-->                                            <small class="text-warning">(S3 status unavailable)</small>
+                                        <!--[if ENDBLOCK]><![endif]-->                                    </a>
+                                </li>
+                                                            <li>
+                                    <a href="#" target="_blank" rel="noopener noreferrer" aria-disabled="true" class="demo-disabled-link">
+                                        <!--[if BLOCK]><![endif]-->                                            <i class="far fa-question-circle text-warning"></i>
+                                        <!--[if ENDBLOCK]><![endif]-->                                        <span>Raw Video</span>
+                                        <!--[if BLOCK]><![endif]-->                                            <small class="text-warning">(S3 status unavailable)</small>
+                                        <!--[if ENDBLOCK]><![endif]-->                                    </a>
+                                </li>
+                                                            <li>
+                                    <a href="#" target="_blank" rel="noopener noreferrer" aria-disabled="true" class="demo-disabled-link">
+                                        <!--[if BLOCK]><![endif]-->                                            <i class="far fa-question-circle text-warning"></i>
+                                        <!--[if ENDBLOCK]><![endif]-->                                        <span>Compressed Video</span>
+                                        <!--[if BLOCK]><![endif]-->                                            <small class="text-warning">(S3 status unavailable)</small>
+                                        <!--[if ENDBLOCK]><![endif]-->                                    </a>
+                                </li>
+                                                            <li>
+                                    <a href="#" target="_blank" rel="noopener noreferrer" aria-disabled="true" class="demo-disabled-link">
+                                        <!--[if BLOCK]><![endif]-->                                            <i class="far fa-question-circle text-warning"></i>
+                                        <!--[if ENDBLOCK]><![endif]-->                                        <span>Compressed Audio</span>
+                                        <!--[if BLOCK]><![endif]-->                                            <small class="text-warning">(S3 status unavailable)</small>
+                                        <!--[if ENDBLOCK]><![endif]-->                                    </a>
+                                </li>
+                                                            <li>
+                                    <a href="#" target="_blank" rel="noopener noreferrer" aria-disabled="true" class="demo-disabled-link">
+                                        <!--[if BLOCK]><![endif]-->                                            <i class="far fa-question-circle text-warning"></i>
+                                        <!--[if ENDBLOCK]><![endif]-->                                        <span>Compressed Noise Reduced Video</span>
+                                        <!--[if BLOCK]><![endif]-->                                            <small class="text-warning">(S3 status unavailable)</small>
+                                        <!--[if ENDBLOCK]><![endif]-->                                    </a>
+                                </li>
+                            <!--[if ENDBLOCK]><![endif]-->                        </ul>
+                        <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]-->                    </div>
+                </div>
+            <!--[if ENDBLOCK]><![endif]-->        </div>
+
+        <div>
+    <!--[if BLOCK]><![endif]-->        <div></div>
+    <!--[if ENDBLOCK]><![endif]--></div>
+    </div>
+
+</div>
+            </div>
+        </div>
+    </main>
+</div>
+
+
+
+
+
+
+
+<script src="../assets/demo.js"></script></body></html>

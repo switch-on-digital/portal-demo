@@ -1,0 +1,393 @@
+<!doctype html>
+<html lang="en"><head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- CSRF Token -->
+    
+    <title>SwitchON Portal | Sign Up - SwitchON Digital Portal - Woolloongabba</title>
+    <link rel="icon" type="image/png" sizes="512x512" href="../assets/favicon.png">
+    <meta name="theme-color" content="#127f6c">
+
+    <!-- Scripts and Styles -->
+    <link rel="preload" as="style" href="../assets/build/assets/app-De9oxGou.css"><link rel="preload" as="style" href="../assets/build/assets/portal-DaC6meWH.css"><link rel="stylesheet" href="../assets/build/assets/app-De9oxGou.css"><link rel="stylesheet" href="../assets/build/assets/portal-DaC6meWH.css">
+
+    <!-- Fonts -->
+    
+    
+
+        
+        <style>
+        .form-check-label a {
+            text-decoration: underline;
+        }
+
+                .btn-primary {
+            background: #000000  !important;
+            border-color: #000000 !important;
+        }
+        .btn-primary:focus {
+            box-shadow: 0 0 0 0.2rem #00000080 !important;
+        }
+            </style>
+<!-- Livewire Styles -->
+<style>/* Make clicks pass-through */
+
+    #nprogress {
+      pointer-events: none;
+    }
+
+    #nprogress .bar {
+      background: var(--livewire-progress-bar-color, #29d);
+
+      position: fixed;
+      z-index: 1031;
+      top: 0;
+      left: 0;
+
+      width: 100%;
+      height: 2px;
+    }
+
+    /* Fancy blur effect */
+    #nprogress .peg {
+      display: block;
+      position: absolute;
+      right: 0px;
+      width: 100px;
+      height: 100%;
+      box-shadow: 0 0 10px var(--livewire-progress-bar-color, #29d), 0 0 5px var(--livewire-progress-bar-color, #29d);
+      opacity: 1.0;
+
+      -webkit-transform: rotate(3deg) translate(0px, -4px);
+          -ms-transform: rotate(3deg) translate(0px, -4px);
+              transform: rotate(3deg) translate(0px, -4px);
+    }
+
+    /* Remove these to get rid of the spinner */
+    #nprogress .spinner {
+      display: block;
+      position: fixed;
+      z-index: 1031;
+      top: 15px;
+      right: 15px;
+    }
+
+    #nprogress .spinner-icon {
+      width: 18px;
+      height: 18px;
+      box-sizing: border-box;
+
+      border: solid 2px transparent;
+      border-top-color: var(--livewire-progress-bar-color, #29d);
+      border-left-color: var(--livewire-progress-bar-color, #29d);
+      border-radius: 50%;
+
+      -webkit-animation: nprogress-spinner 400ms linear infinite;
+              animation: nprogress-spinner 400ms linear infinite;
+    }
+
+    .nprogress-custom-parent {
+      overflow: hidden;
+      position: relative;
+    }
+
+    .nprogress-custom-parent #nprogress .spinner,
+    .nprogress-custom-parent #nprogress .bar {
+      position: absolute;
+    }
+
+    @-webkit-keyframes nprogress-spinner {
+      0%   { -webkit-transform: rotate(0deg); }
+      100% { -webkit-transform: rotate(360deg); }
+    }
+    @keyframes nprogress-spinner {
+      0%   { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+    </style><style type="text/css">
+.vue-modal-resizer {
+  display: block;
+  overflow: hidden;
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  right: 0;
+  bottom: 0;
+  z-index: 9999999;
+  background: transparent;
+  cursor: se-resize;
+}
+.vue-modal-resizer::after {
+  display: block;
+  position: absolute;
+  content: '';
+  background: transparent;
+  left: 0;
+  top: 0;
+  width: 0;
+  height: 0;
+  border-bottom: 10px solid #ddd;
+  border-left: 10px solid transparent;
+}
+.vue-modal-resizer.clicked::after {
+  border-bottom: 10px solid #369be9;
+}
+</style><style type="text/css">
+.v--modal-block-scroll {
+  overflow: hidden;
+  width: 100vw;
+}
+.v--modal-overlay {
+  position: fixed;
+  box-sizing: border-box;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.2);
+  z-index: 999;
+  opacity: 1;
+}
+.v--modal-overlay.scrollable {
+  height: 100%;
+  min-height: 100vh;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+}
+.v--modal-overlay .v--modal-background-click {
+  width: 100%;
+  min-height: 100%;
+  height: auto;
+}
+.v--modal-overlay .v--modal-box {
+  position: relative;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+.v--modal-overlay.scrollable .v--modal-box {
+  margin-bottom: 2px;
+}
+.v--modal {
+  background-color: white;
+  text-align: left;
+  border-radius: 3px;
+  box-shadow: 0 20px 60px -2px rgba(27, 33, 58, 0.4);
+  padding: 0;
+}
+.v--modal.v--modal-fullscreen {
+  width: 100vw;
+  height: 100vh;
+  margin: 0;
+  left: 0;
+  top: 0;
+}
+.v--modal-top-right {
+  display: block;
+  position: absolute;
+  right: 0;
+  top: 0;
+}
+.overlay-fade-enter-active,
+.overlay-fade-leave-active {
+  transition: all 0.2s;
+}
+.overlay-fade-enter,
+.overlay-fade-leave-active {
+  opacity: 0;
+}
+.nice-modal-fade-enter-active,
+.nice-modal-fade-leave-active {
+  transition: all 0.4s;
+}
+.nice-modal-fade-enter,
+.nice-modal-fade-leave-active {
+  opacity: 0;
+  transform: translateY(-20px);
+}
+</style><style type="text/css">
+.vue-dialog div {
+  box-sizing: border-box;
+}
+.vue-dialog .dialog-flex {
+  width: 100%;
+  height: 100%;
+}
+.vue-dialog .dialog-content {
+  flex: 1 0 auto;
+  width: 100%;
+  padding: 15px;
+  font-size: 14px;
+}
+.vue-dialog .dialog-c-title {
+  font-weight: 600;
+  padding-bottom: 15px;
+}
+.vue-dialog .dialog-c-text {
+}
+.vue-dialog .vue-dialog-buttons {
+  display: flex;
+  flex: 0 1 auto;
+  width: 100%;
+  border-top: 1px solid #eee;
+}
+.vue-dialog .vue-dialog-buttons-none {
+  width: 100%;
+  padding-bottom: 15px;
+}
+.vue-dialog-button {
+  font-size: 12px !important;
+  background: transparent;
+  padding: 0;
+  margin: 0;
+  border: 0;
+  cursor: pointer;
+  box-sizing: border-box;
+  line-height: 40px;
+  height: 40px;
+  color: inherit;
+  font: inherit;
+  outline: none;
+}
+.vue-dialog-button:hover {
+  background: rgba(0, 0, 0, 0.01);
+}
+.vue-dialog-button:active {
+  background: rgba(0, 0, 0, 0.025);
+}
+.vue-dialog-button:not(:first-of-type) {
+  border-left: 1px solid #eee;
+}
+</style><style type="text/css">a[data-v-82963a40]{cursor:pointer}</style><link rel="stylesheet" href="../assets/demo.css"></head>
+<body class="layout-general onboarding-sign-up demo-mode"><aside class="demo-mode-banner"><span>Interactive demo · Changes are not saved</span><a href="../index.html">All screens</a></aside>
+<noscript>
+    <style type="text/css">
+        #app {display:none;}
+        #no-js {height: 100vh; width: 100vw; display: flex; justify-content: center; align-items: center;}
+    </style>
+    <div id="no-js">
+        SwitchON Portal requires JavaScript to be enabled in your browser to use it.
+    </div>
+</noscript>
+<div id="app">
+    <main class="container-fluid">
+        <div class="row">
+            <div class="col-md-2"></div>
+            <div class="col-md-8 d-flex align-items-center justify-content-center min-vh-100">
+                    <div class="container-fluid p-3">
+    <div class="row">
+        <div class="col-md-3"></div>
+        <div class="col-md-6">
+
+            <div class="card">
+                <div class="card-header">
+                    <div class="d-flex w-100 align-items-center justify-content-center">
+                        <img class="img-fluid" style="max-height: 150px;" src="../assets/images/switchon-logo.png">
+                    </div>
+                </div>
+                <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]-->                <div class="card-body">
+                    <form class="form-horizontal" action="#" method="get" data-demo-form="true">
+                        <div class="row">
+                            <div>
+                                <div class="col-md-12">
+                                    <h4 class="text-start">Create a strong portal password</h4>
+                                    <p class="text-start mb-4">This is the password you will use to log into
+                                        the SwitchON Portal portal.</p>
+                                </div>
+                                <div class="col-sm-12 col-md-12">
+                                    <div class="form-group">
+    <!--[if BLOCK]><![endif]-->        <label class="form-label" for="password">
+            Portal Password*
+        </label>
+    <!--[if ENDBLOCK]><![endif]-->    <input type="password" class=" form-control " id="password" placeholder="">
+        <!--[if BLOCK]><![endif]-->            <small id="password_help" class="form-text text-muted">
+                Passwords must be at least eight characters, contain uppercase and lowercase characters, include at least one number, one symbol for example (!@#$%^&amp;*) and not be found in a compromised database leak.
+            </small>
+        <!--[if ENDBLOCK]><![endif]-->
+    <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]--></div>
+                                </div>
+                                <div class="col-sm-12 col-md-12">
+                                    <div class="form-group">
+    <!--[if BLOCK]><![endif]-->        <label class="form-label" for="password_confirmation">
+            Confirm Portal Password*
+        </label>
+    <!--[if ENDBLOCK]><![endif]-->    <input type="password" class=" form-control " id="password_confirmation" placeholder="">
+        <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]-->
+    <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]--></div>
+                                </div>
+                            </div>
+                            <div style="display: none;">
+                                <div class="col-md-12">
+                                    <h4 class="text-start">Create a strong app password</h4>
+                                    <p class="text-start mb-4">This is the password you will use to log into
+                                        the SwitchON Portal app on your mobile device.</p>
+                                </div>
+                                <div class="col-sm-12 col-md-12">
+                                    <div class="form-group">
+    <!--[if BLOCK]><![endif]-->        <label class="form-label" for="app_password">
+            App Password*
+        </label>
+    <!--[if ENDBLOCK]><![endif]-->    <input type="password" class=" form-control " id="app_password" placeholder="">
+        <!--[if BLOCK]><![endif]-->            <small id="app_password_help" class="form-text text-muted">
+                Passwords must be at least eight characters, contain uppercase and lowercase characters, include at least one number, one symbol for example (!@#$%^&amp;*) and not be found in a compromised database leak.
+            </small>
+        <!--[if ENDBLOCK]><![endif]-->
+    <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]--></div>
+                                </div>
+
+                                <div class="col-sm-12 col-md-12">
+                                    <div class="form-group">
+    <!--[if BLOCK]><![endif]-->        <label class="form-label" for="app_password_confirmation">
+            Confirm App Password*
+        </label>
+    <!--[if ENDBLOCK]><![endif]-->    <input type="password" class=" form-control " id="app_password_confirmation" placeholder="">
+        <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]-->
+    <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]--></div>
+                                </div>
+
+                            </div>
+                            <div class="col-sm-12" style="display: none;">
+                                <div class="form-check ml-1">
+                                    <input id="terms_and_conditions" type="checkbox" class="form-check-input">
+                                    <label class="form-check-label" for="terms_and_conditions">
+                                        I agree to the <a target="_blank" href="#">Terms &amp;
+                                            Conditions</a> and <a target="_blank" href="139-privacy-policy.html">Privacy
+                                            Policy</a>*
+                                    </label>
+
+                                    <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]-->                                </div>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+                <div class="card-footer">
+                    <button class="btn btn-link float-left" style="display: none;">Back</button>
+                    <button class="btn btn-primary text-white float-right">Next
+                    </button>
+                    <button class="btn btn-primary text-white float-right" style="display: none;">Sign Up
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+                <div class="d-flex justify-content-center align-items-center flex-column">
+                    <h2 class="code font-weight-bold">
+                                            </h2>
+
+                    <div class="message" style="padding: 10px;">
+                                            </div>
+                </div>
+            </div>
+        </div>
+    </main>
+</div>
+
+
+
+
+
+<script src="../assets/demo.js"></script></body></html>

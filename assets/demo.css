@@ -1,0 +1,336 @@
+:root {
+    color-scheme: light;
+}
+
+.demo-index {
+    font-family: Inter, "Segoe UI", sans-serif;
+    color: #23332f;
+    background: #f3f6f5;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+}
+
+.demo-index {
+    min-height: 100vh;
+    background: #f3f6f5;
+}
+
+.demo-hero {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+    padding: 2rem max(1.5rem, calc((100vw - 1180px) / 2));
+    color: white;
+    background: linear-gradient(120deg, #0d413a, #127f6c);
+}
+
+.demo-hero img {
+    object-fit: contain;
+    border-radius: 12px;
+    background: white;
+}
+
+.demo-hero p,
+.demo-hero h1 {
+    margin: 0;
+}
+
+.demo-hero p {
+    margin-bottom: .35rem;
+    font-size: .75rem;
+    font-weight: 700;
+    letter-spacing: .12em;
+    opacity: .8;
+}
+
+.demo-hero h1 {
+    margin-bottom: .35rem;
+    font-size: clamp(1.5rem, 3vw, 2.2rem);
+}
+
+.demo-hero span {
+    color: #e4f2ee;
+}
+
+.demo-index main {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem 1rem;
+}
+
+.screen-search {
+    display: grid;
+    gap: .5rem;
+    max-width: 540px;
+    margin-bottom: 1.25rem;
+    font-size: .9rem;
+    font-weight: 600;
+}
+
+.screen-search input {
+    width: 100%;
+    padding: .8rem 1rem;
+    border: 1px solid #cbd8d4;
+    border-radius: 8px;
+    font: inherit;
+}
+
+.screen-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: .85rem;
+}
+
+.screen-card {
+    display: grid;
+    min-height: 158px;
+    grid-template-columns: 42px 1fr;
+    grid-template-rows: 42px 1fr auto;
+    align-items: center;
+    gap: .2rem .75rem;
+    padding: 1rem;
+    border: 1px solid #e1e9e6;
+    border-radius: 12px;
+    color: inherit;
+    background: white;
+    box-shadow: 0 3px 12px #183e350b;
+    text-decoration: none;
+    transition: border-color .15s, transform .15s, box-shadow .15s;
+}
+
+.screen-card[hidden] {
+    display: none;
+}
+
+[data-demo-tab-panel][hidden] {
+    display: none !important;
+}
+
+.screen-card:hover,
+.screen-card:focus-visible {
+    transform: translateY(-2px);
+    border-color: #127f6c;
+    box-shadow: 0 8px 20px #183e351a;
+    text-decoration: none;
+}
+
+.screen-card-icon {
+    display: grid;
+    width: 42px;
+    height: 42px;
+    grid-row: 1 / 3;
+    place-items: center;
+    border-radius: 12px;
+    color: #0e7666;
+    background: #e8f4f0;
+}
+
+.screen-card-icon svg {
+    width: 22px;
+    height: 22px;
+}
+
+.screen-card-category {
+    color: #127f6c;
+    font-size: .72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: .06em;
+}
+
+.screen-card strong {
+    align-self: start;
+    font-size: 1.05rem;
+}
+
+.screen-card code {
+    grid-column: 1 / -1;
+    align-self: end;
+    color: #6a7975;
+    font-size: .78rem;
+}
+
+.empty-state,
+.demo-skipped {
+    padding: 1rem;
+    color: #52615d;
+    background: #e7efec;
+    border-radius: 8px;
+}
+
+.demo-index footer {
+    padding: 2rem 0 1rem;
+    color: #687773;
+    font-size: .82rem;
+    text-align: center;
+}
+
+.demo-mode-banner {
+    position: fixed;
+    z-index: 99999;
+    top: 0;
+    right: 0;
+    left: 0;
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    padding: .45rem 1rem;
+    color: white;
+    background: #0d413a;
+    font: 600 13px/1.35 Inter, "Segoe UI", sans-serif;
+}
+
+.demo-mode-banner a {
+    color: #bce7d9 !important;
+    text-decoration: underline !important;
+}
+
+body.demo-mode {
+    padding-top: 32px;
+}
+
+.demo-remote-image {
+    min-height: 30px;
+    background: #edf2f0;
+    object-fit: contain;
+}
+
+.demo-disabled-link {
+    cursor: not-allowed !important;
+    opacity: .6;
+}
+
+.demo-embed-placeholder {
+    display: grid;
+    min-height: 120px;
+    place-items: center;
+    padding: 1rem;
+    color: #52615d;
+    background: #e7efec;
+    border: 1px dashed #9aaca6;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.demo-sample-video {
+    margin-top: 1.5rem;
+    padding: 1rem;
+    border: 1px solid #e0e8e5;
+    border-radius: 10px;
+    background: white;
+}
+
+.demo-sample-video h2 {
+    margin: 0 0 .75rem;
+    font-size: 1.1rem;
+}
+
+.demo-sample-video video {
+    display: block;
+    width: 100%;
+    max-width: 720px;
+}
+
+.demo-chart-capture {
+    display: block;
+}
+
+.demo-notice {
+    position: fixed;
+    z-index: 100000;
+    right: 1.5rem;
+    bottom: 1.5rem;
+    max-width: min(90vw, 380px);
+    padding: .85rem 1rem;
+    border-radius: 8px;
+    color: white;
+    background: #0d413a;
+    box-shadow: 0 8px 26px #0003;
+    opacity: 0;
+    pointer-events: none;
+    transform: translateY(8px);
+    transition: opacity .18s, transform .18s;
+}
+
+.demo-notice.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+body.demo-video-detail .video-js-responsive-container {
+    width: min(100%, 38rem);
+    aspect-ratio: 1;
+    flex: 0 0 auto;
+    margin: 0 auto;
+    overflow: hidden;
+    background: #101716;
+}
+
+body.demo-video-detail .video-js-responsive-container .video-js {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+@media (max-width: 600px) {
+    .demo-hero {
+        align-items: flex-start;
+        padding: 1.25rem;
+    }
+
+    .demo-hero img {
+        width: 44px;
+        height: 44px;
+    }
+
+    .demo-index main {
+        padding: 1.25rem;
+    }
+}
+
+@media (max-width: 767.98px) {
+    body.demo-mode .side-nav {
+        top: 93px;
+    }
+
+    body.demo-mode .sidebar-scrim {
+        inset: 93px 0 0;
+    }
+
+    body.demo-video-detail #app main .row > .col-md-12.pt-3.pb-1 {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: .75rem;
+    }
+
+    body.demo-video-detail .page-title {
+        margin-bottom: 0;
+        font-size: clamp(1.25rem, 6vw, 1.6rem);
+        overflow-wrap: anywhere;
+    }
+
+    body.demo-video-detail .actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: .5rem;
+    }
+
+    body.demo-video-detail .actions a {
+        flex: 1 1 calc(50% - .5rem);
+        min-width: min(100%, 9rem);
+        margin: 0 !important;
+        text-align: center;
+        white-space: normal;
+    }
+
+    body.demo-video-detail .video-js-responsive-container {
+        width: min(100%, 30rem);
+    }
+}

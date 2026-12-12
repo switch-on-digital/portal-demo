@@ -1,0 +1,1123 @@
+<!doctype html>
+<html lang="en"><head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- CSRF Token -->
+    
+    
+    
+    
+    
+
+    <title>SwitchON Portal | Edit SwitchON Demo - Gold Coast</title>
+    <link rel="icon" type="image/png" sizes="512x512" href="../assets/favicon.png">
+    <meta name="theme-color" content="#127f6c">
+
+    <!-- Scripts and Styles -->
+    <link rel="preload" as="style" href="../assets/build/assets/app-De9oxGou.css"><link rel="preload" as="style" href="../assets/build/assets/portal-DaC6meWH.css"><link rel="stylesheet" href="../assets/build/assets/app-De9oxGou.css"><link rel="stylesheet" href="../assets/build/assets/portal-DaC6meWH.css">
+
+    <!-- Fonts -->
+    
+    
+
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+    
+    
+    
+        
+<!-- Livewire Styles -->
+<style>/* Make clicks pass-through */
+
+    #nprogress {
+      pointer-events: none;
+    }
+
+    #nprogress .bar {
+      background: var(--livewire-progress-bar-color, #29d);
+
+      position: fixed;
+      z-index: 1031;
+      top: 0;
+      left: 0;
+
+      width: 100%;
+      height: 2px;
+    }
+
+    /* Fancy blur effect */
+    #nprogress .peg {
+      display: block;
+      position: absolute;
+      right: 0px;
+      width: 100px;
+      height: 100%;
+      box-shadow: 0 0 10px var(--livewire-progress-bar-color, #29d), 0 0 5px var(--livewire-progress-bar-color, #29d);
+      opacity: 1.0;
+
+      -webkit-transform: rotate(3deg) translate(0px, -4px);
+          -ms-transform: rotate(3deg) translate(0px, -4px);
+              transform: rotate(3deg) translate(0px, -4px);
+    }
+
+    /* Remove these to get rid of the spinner */
+    #nprogress .spinner {
+      display: block;
+      position: fixed;
+      z-index: 1031;
+      top: 15px;
+      right: 15px;
+    }
+
+    #nprogress .spinner-icon {
+      width: 18px;
+      height: 18px;
+      box-sizing: border-box;
+
+      border: solid 2px transparent;
+      border-top-color: var(--livewire-progress-bar-color, #29d);
+      border-left-color: var(--livewire-progress-bar-color, #29d);
+      border-radius: 50%;
+
+      -webkit-animation: nprogress-spinner 400ms linear infinite;
+              animation: nprogress-spinner 400ms linear infinite;
+    }
+
+    .nprogress-custom-parent {
+      overflow: hidden;
+      position: relative;
+    }
+
+    .nprogress-custom-parent #nprogress .spinner,
+    .nprogress-custom-parent #nprogress .bar {
+      position: absolute;
+    }
+
+    @-webkit-keyframes nprogress-spinner {
+      0%   { -webkit-transform: rotate(0deg); }
+      100% { -webkit-transform: rotate(360deg); }
+    }
+    @keyframes nprogress-spinner {
+      0%   { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+    </style><style type="text/css">
+.vue-modal-resizer {
+  display: block;
+  overflow: hidden;
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  right: 0;
+  bottom: 0;
+  z-index: 9999999;
+  background: transparent;
+  cursor: se-resize;
+}
+.vue-modal-resizer::after {
+  display: block;
+  position: absolute;
+  content: '';
+  background: transparent;
+  left: 0;
+  top: 0;
+  width: 0;
+  height: 0;
+  border-bottom: 10px solid #ddd;
+  border-left: 10px solid transparent;
+}
+.vue-modal-resizer.clicked::after {
+  border-bottom: 10px solid #369be9;
+}
+</style><style type="text/css">
+.v--modal-block-scroll {
+  overflow: hidden;
+  width: 100vw;
+}
+.v--modal-overlay {
+  position: fixed;
+  box-sizing: border-box;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.2);
+  z-index: 999;
+  opacity: 1;
+}
+.v--modal-overlay.scrollable {
+  height: 100%;
+  min-height: 100vh;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+}
+.v--modal-overlay .v--modal-background-click {
+  width: 100%;
+  min-height: 100%;
+  height: auto;
+}
+.v--modal-overlay .v--modal-box {
+  position: relative;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+.v--modal-overlay.scrollable .v--modal-box {
+  margin-bottom: 2px;
+}
+.v--modal {
+  background-color: white;
+  text-align: left;
+  border-radius: 3px;
+  box-shadow: 0 20px 60px -2px rgba(27, 33, 58, 0.4);
+  padding: 0;
+}
+.v--modal.v--modal-fullscreen {
+  width: 100vw;
+  height: 100vh;
+  margin: 0;
+  left: 0;
+  top: 0;
+}
+.v--modal-top-right {
+  display: block;
+  position: absolute;
+  right: 0;
+  top: 0;
+}
+.overlay-fade-enter-active,
+.overlay-fade-leave-active {
+  transition: all 0.2s;
+}
+.overlay-fade-enter,
+.overlay-fade-leave-active {
+  opacity: 0;
+}
+.nice-modal-fade-enter-active,
+.nice-modal-fade-leave-active {
+  transition: all 0.4s;
+}
+.nice-modal-fade-enter,
+.nice-modal-fade-leave-active {
+  opacity: 0;
+  transform: translateY(-20px);
+}
+</style><style type="text/css">
+.vue-dialog div {
+  box-sizing: border-box;
+}
+.vue-dialog .dialog-flex {
+  width: 100%;
+  height: 100%;
+}
+.vue-dialog .dialog-content {
+  flex: 1 0 auto;
+  width: 100%;
+  padding: 15px;
+  font-size: 14px;
+}
+.vue-dialog .dialog-c-title {
+  font-weight: 600;
+  padding-bottom: 15px;
+}
+.vue-dialog .dialog-c-text {
+}
+.vue-dialog .vue-dialog-buttons {
+  display: flex;
+  flex: 0 1 auto;
+  width: 100%;
+  border-top: 1px solid #eee;
+}
+.vue-dialog .vue-dialog-buttons-none {
+  width: 100%;
+  padding-bottom: 15px;
+}
+.vue-dialog-button {
+  font-size: 12px !important;
+  background: transparent;
+  padding: 0;
+  margin: 0;
+  border: 0;
+  cursor: pointer;
+  box-sizing: border-box;
+  line-height: 40px;
+  height: 40px;
+  color: inherit;
+  font: inherit;
+  outline: none;
+}
+.vue-dialog-button:hover {
+  background: rgba(0, 0, 0, 0.01);
+}
+.vue-dialog-button:active {
+  background: rgba(0, 0, 0, 0.025);
+}
+.vue-dialog-button:not(:first-of-type) {
+  border-left: 1px solid #eee;
+}
+</style><style type="text/css">a[data-v-82963a40]{cursor:pointer}</style><link rel="stylesheet" href="../assets/demo.css"></head>
+<body class="portal-location-edit demo-mode"><aside class="demo-mode-banner"><span>Interactive demo · Changes are not saved</span><a href="../index.html">All screens</a></aside>
+<noscript>
+    <style type="text/css">
+        #app {display:none;}
+        #no-js {height: 100vh; width: 100vw; display: flex; justify-content: center; align-items: center;}
+    </style>
+    <div id="no-js">
+        SwitchON Portal requires JavaScript to be enabled in your browser to use it.
+    </div>
+</noscript>
+<div id="app">
+    <div class="nav-container">
+    <div class="global-notification w-100">
+            </div>
+
+    <div class="nav-accent">
+
+    </div>
+    <nav class="navbar navbar-expand-md navbar-gray shadow-sm d-flex flex-column">
+        <div class="d-flex justify-content-between w-100">
+            <div class="d-flex align-items-center">
+                <div class="sidebar-toggle-burger">
+    <a class="navbar-brand demo-disabled-link" href="#" aria-disabled="true">
+        <img src="../assets/images/switchon-icon.png" class="logo img-fluid" alt="SwitchON Portal">
+        <span style="display: none;">SwitchON Portal</span>
+    </a>
+    <button type="button" class="opened" aria-label="Toggle navigation" aria-controls="portal-side-navigation" :aria-expanded="opened.toString()" aria-expanded="true">
+        <i class="fas fa-chevron-left" aria-hidden="true"></i>
+        <i class="fas fa-chevron-right" aria-hidden="true" style="display: none;"></i>
+    </button>
+</div>
+            </div>
+                            <div class="navbar-right d-flex align-items-center">
+                                                            
+                    <div class="account d-flex align-items-center">
+                        <div class="name d-flex flex-column mr-2">
+                            <span class="text-white name text-right">Admin User</span>
+                            <span class="text-white account text-right">
+                                <span></span>
+                                - Developer</span>
+                        </div>
+                        <div class="rounded-circle" style="width: 30px; height: 30px; background: rgb(255, 255, 255);">
+                            <img class="img-fluid rounded-circle demo-remote-image">
+                        </div>
+                    </div>
+                </div>
+                    </div>
+    </nav>
+</div>
+    <main class="d-flex">
+                    <div class="d-flex">
+    <button class="sidebar-scrim is-visible" type="button" aria-label="Close navigation"></button>
+    <aside id="portal-side-navigation" class="side-nav d-flex flex-column justify-content-between ">
+        <div>
+    <ul>
+                    <li>
+                <a href="002-report.html" class="">
+                    <i class="fal fa-file-alt" aria-hidden="true"></i>
+                    <span>
+                        Reports
+                    </span>
+                </a>
+            </li>
+        
+                    <li>
+                <a href="003-import.html" class="">
+                    <i class="fal fa-file-import" aria-hidden="true"></i>
+                    <span>
+                        Imports
+                    </span>
+                </a>
+            </li>
+        
+                    <li>
+                <a href="004-analytics.html" class="">
+                    <i class="fal fa-chart-pie" aria-hidden="true"></i>
+                    <span>
+                        Analytics
+                    </span>
+                </a>
+            </li>
+        
+                    <li>
+                <a href="001-video.html" class="">
+                    <i class="fal fa-play-circle" aria-hidden="true"></i>
+                    <span>
+                        Videos
+                    </span>
+                </a>
+            </li>
+        
+                    <li>
+                <a href="005-location.html" class="is-active">
+                    <i class="fal fa-map-marker-alt" aria-hidden="true"></i>
+                    <span>
+                        Locations
+                    </span>
+                </a>
+            </li>
+        
+        
+        
+        <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]-->
+                    <li>
+                <a href="006-account.html" class="">
+                    <i class="fal fa-users" aria-hidden="true"></i>
+                    <span>
+                        Accounts
+                    </span>
+                </a>
+            </li>
+        
+                    <li>
+                <a href="007-technician.html" class="">
+                    <i class="fal fa-user-cog" aria-hidden="true"></i>
+                    <span>
+                        Technicians
+                    </span>
+                </a>
+            </li>
+        
+        <li>
+            <a href="008-information-faq.html" class="">
+                <i class="fal fa-comments" aria-hidden="true"></i>
+                <span>
+                    FAQ
+                </span>
+            </a>
+        </li>
+
+        <li>
+            <a href="009-information-training.html" class="">
+                <i class="fal fa-book-reader" aria-hidden="true"></i>
+                <span>
+                    Training
+                </span>
+            </a>
+        </li>
+
+                    <li>
+                <a href="010-support.html" class="">
+                    <i class="fal fa-headset" aria-hidden="true"></i>
+                    <span>
+                        Support
+                    </span>
+                </a>
+            </li>
+                            <li>
+                <a href="011-support-technical.html" class="">
+                    <i class="fal fa-life-ring" aria-hidden="true"></i>
+                    <span>
+                        Technical Support
+                    </span>
+                </a>
+            </li>
+            </ul>
+            <!--[if BLOCK]><![endif]-->            <ul>
+                <li>
+                    <span>
+                        Onboarding
+                    </span>
+                </li>
+                <!--[if BLOCK]><![endif]-->                    <li>
+                        <a href="012-onboarding-account-creation.html">
+                            <i class="fal fa-map-marked-alt" aria-hidden="true"></i>
+                            <span>
+                                New Location
+                            </span>
+                        </a>
+                    </li>
+                <!--[if ENDBLOCK]><![endif]-->                                    <li>
+                        <a href="013-email.html">
+                            <i class="fal fa-envelope" aria-hidden="true"></i>
+                            <span>
+                                Update Emails
+                            </span>
+                        </a>
+                    </li>
+                
+                <!--[if BLOCK]><![endif]-->                    <li>
+                        <a href="014-onboarding-emails.html">
+                            <i class="fal fa-envelope-open-text" aria-hidden="true"></i>
+                            <span>
+                                Preview Emails
+                            </span>
+                        </a>
+                    </li>
+                <!--[if ENDBLOCK]><![endif]-->            </ul>
+        <!--[if ENDBLOCK]><![endif]-->        
+
+    <ul>
+
+                    <li>
+                <span>
+                    Tools
+                </span>
+            </li>
+        
+                    <li>
+                <a href="015-ip-ignore.html" class="">
+                    <i class="fal fa-ban" aria-hidden="true"></i>
+                    <span>
+                        Analytics Ip Ignore list
+                    </span>
+                </a>
+            </li>
+                            <li>
+                <a target="_blank" href="#" rel="noopener noreferrer" aria-disabled="true" class="demo-disabled-link">
+                    <i class="fal fa-tachometer-alt" aria-hidden="true"></i>
+                    <span>
+                        Monitoring
+                    </span>
+                </a>
+            </li>
+        
+        <!--[if BLOCK]><![endif]-->            <li>
+                <a href="016-firewall.html" class="">
+                    <i class="fal fa-shield-alt" aria-hidden="true"></i>
+                    <span>
+                        WAF
+                    </span>
+                </a>
+            </li>
+        <!--[if ENDBLOCK]><![endif]-->
+        <!--[if BLOCK]><![endif]-->            <li>
+                <span>
+                    Developer Tools
+                </span>
+            </li>
+            <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]-->            <!--[if BLOCK]><![endif]-->                <li>
+                    <a href="#" aria-disabled="true" class="demo-disabled-link">
+                        <i class="fal fa-sync-alt" aria-hidden="true"></i>
+                        <span>
+                            Horizon
+                        </span>
+                    </a>
+                </li>
+            <!--[if ENDBLOCK]><![endif]-->            <li>
+                <a href="#" aria-disabled="true" class="demo-disabled-link">
+                    <i class="fal fa-book-open" aria-hidden="true"></i>
+                    <span>
+                        Documentation
+                    </span>
+                </a>
+            </li>
+            <li>
+                <a href="017-debug-ocr.html" class="">
+                    <i class="fal fa-search" aria-hidden="true"></i>
+                    <span>
+                        OCR Logging
+                    </span>
+                </a>
+            </li>
+        <!--[if ENDBLOCK]><![endif]-->        <li>
+            <span>
+                My Account
+            </span>
+        </li>
+        <li>
+            <a href="018-settings.html" class="">
+                <i class="fal fa-sliders-h" aria-hidden="true"></i>
+                <span>
+                    Settings
+                </span>
+            </a>
+        </li>
+        <li>
+            <a href="#" aria-disabled="true" class="demo-disabled-link">
+                <i class="fal fa-door-open" aria-hidden="true"></i>
+                <span>
+                    Logout
+                </span>
+            </a>
+        </li>
+    </ul>
+    <form id="logout-form" action="#" method="get" style="display: none;" data-demo-form="true">
+            </form>
+</div>
+
+    </aside>
+    <div class="sidebar-toggler">
+        <button>
+            <i class="fal fa-chevron-right" style="display: none;"></i>
+            <i class="fal fa-chevron-left"></i>
+        </button>
+    </div>
+</div>
+                <div class="container-fluid overflow-x-scroll">
+            <div class="row">
+
+                <div class="col-md-12 pt-3 pb-1 d-flex justify-content-between">
+
+                    <nav aria-label="breadcrumb" class="d-flex align-items-center">
+                        <h1 class="page-title">Edit SwitchON Demo - Gold Coast</h1>
+                    </nav>
+                                <a href="#" class="btn btn-md btn-danger text-white float-right display-table align-self-start demo-disabled-link" aria-disabled="true">
+            Delete Location
+            <i class="fas fa-trash-alt ml-2"></i>
+        </a>
+                    </div>
+            </div>
+            <div class="row">
+                <div class="container-fluid">
+                    <div class="row">
+                        <div class="col-md-12">
+                                                        <h3></h3>
+                        </div>
+                    </div>
+                </div>
+                    <div class="w-100">
+    <div class="container-fluid">
+        <div class="row">
+    <div class="col-md-12">
+        <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]-->    </div>
+</div>
+    </div>
+    <form class="form-horizontal" id="form-location" data-demo-tab-group="0" action="#" method="get" data-demo-form="true">
+        <div class="w-100">
+    <div class="col-md-12">
+        <nav class="alpine-tabs">
+            <!--[if BLOCK]><![endif]-->                <a href="#" data-demo-tab="general" class="active" aria-selected="true">
+                    General
+                </a>
+                            <a href="#" data-demo-tab="regions" aria-selected="false">
+                    Regions
+                </a>
+                            <a href="#" data-demo-tab="customer_page" aria-selected="false">
+                    Customer Page
+                </a>
+                            <a href="#" data-demo-tab="email_notifications" aria-selected="false">
+                    Email Notifications
+                </a>
+            <!--[if ENDBLOCK]><![endif]-->            <div class="actions ml-auto d-flex">
+                <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]-->            </div>
+        </nav>
+    </div>
+    <!--[if BLOCK]><![endif]-->        <div class="col-md-12 demo-tab-panel" style="" data-demo-tab-panel="general">
+            <div class="card">
+                    <div class="card-body">
+                        <div class="row">
+                            <div class="col-md-4">
+                                <div class="form-group">
+    <!--[if BLOCK]><![endif]-->        <label class="form-label" for="loc_name">
+            Location name
+        </label>
+    <!--[if ENDBLOCK]><![endif]-->    <input type="text" class=" form-control " id="loc_name" placeholder="Location name">
+        <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]-->
+    <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]--></div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="form-group">
+    <!--[if BLOCK]><![endif]-->        <label class="form-label" for="address">
+            Address*
+        </label>
+    <!--[if ENDBLOCK]><![endif]-->    <input type="text" class=" form-control " id="address" placeholder="Address">
+        <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]-->
+    <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]--></div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="form-group">
+    <!--[if BLOCK]><![endif]-->        <label class="form-label" for="country_code">
+            Country Code*
+        </label>
+    <!--[if ENDBLOCK]><![endif]-->    <div>
+        <select class=" form-control  " id="country_code">
+            <option hidden="">Select a Country Code*</option>
+            <!--[if BLOCK]><![endif]-->                <option value="AU">
+                    Australia
+                </option>
+                            <option value="NZ">
+                    New Zealand
+                </option>
+            <!--[if ENDBLOCK]><![endif]-->        </select>
+    </div>
+    <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]-->
+    <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]--></div>
+<style>
+    .choices__list--dropdown .choices__item--selectable,
+    .choices__list[aria-expanded] .choices__item--selectable {
+        padding-right: 0 !important;
+    }
+
+    label.mb-0 .form-group {
+        margin-bottom: 0 !important;
+    }
+</style>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="form-group">
+    <!--[if BLOCK]><![endif]-->        <label class="form-label" for="phone">
+            Phone*
+        </label>
+    <!--[if ENDBLOCK]><![endif]-->    <input type="" class=" form-control " id="phone" placeholder="Phone">
+        <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]-->
+    <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]--></div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="form-group">
+    <!--[if BLOCK]><![endif]-->        <label class="form-label" for="email">
+            Email*
+        </label>
+    <!--[if ENDBLOCK]><![endif]-->    <input type="text" class=" form-control " id="email" placeholder="Email">
+        <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]-->
+    <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]--></div>
+                            </div>
+                            <!--[if BLOCK]><![endif]-->                                <div class="col-md-2">
+                                    <div class="form-group">
+    <!--[if BLOCK]><![endif]-->        <label class="form-label" for="state">
+            State*
+        </label>
+    <!--[if ENDBLOCK]><![endif]-->    <div>
+        <select class=" form-control  " id="state">
+            <option hidden="">Select a State*</option>
+            <!--[if BLOCK]><![endif]-->                <option value="NSW">
+                    New South Wales
+                </option>
+                            <option value="QLD">
+                    Queensland
+                </option>
+                            <option value="NT">
+                    Northern Territory
+                </option>
+                            <option value="WA">
+                    Western Australia
+                </option>
+                            <option value="SA">
+                    South Australia
+                </option>
+                            <option value="VIC">
+                    Victoria
+                </option>
+                            <option value="ACT">
+                    Australian Capital Territory
+                </option>
+                            <option value="TAS">
+                    Tasmania
+                </option>
+            <!--[if ENDBLOCK]><![endif]-->        </select>
+    </div>
+    <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]-->
+    <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]--></div>
+<style>
+    .choices__list--dropdown .choices__item--selectable,
+    .choices__list[aria-expanded] .choices__item--selectable {
+        padding-right: 0 !important;
+    }
+
+    label.mb-0 .form-group {
+        margin-bottom: 0 !important;
+    }
+</style>
+                                </div>
+                            <!--[if ENDBLOCK]><![endif]-->                            <div class="col-md-2">
+                                <div class="form-group">
+    <!--[if BLOCK]><![endif]-->        <label class="form-label" for="store_id">
+            Store ID
+        </label>
+    <!--[if ENDBLOCK]><![endif]-->    <input type="text" class=" form-control " id="store_id" placeholder="Store ID">
+        <!--[if BLOCK]><![endif]-->            <small id="store_id_help" class="form-text text-muted">
+                Please note that this is NOT the locations Customer Number
+            </small>
+        <!--[if ENDBLOCK]><![endif]-->
+    <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]--></div>
+                            </div>
+                            <!--[if BLOCK]><![endif]-->                                <div class="col-md-4">
+                                    <div class="form-group">
+    <!--[if BLOCK]><![endif]-->        <label class="form-label" for="sms_name">
+            SMS Name
+        </label>
+    <!--[if ENDBLOCK]><![endif]-->    <input type="text" class=" form-control " id="sms_name" placeholder="SMS Name">
+        <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]-->
+    <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]--></div>
+                                </div>
+                                <div class="col-md-4">
+                                    <div class="form-group">
+    <!--[if BLOCK]><![endif]-->        <label class="form-label" for="customer_number">
+            Customer Number
+        </label>
+    <!--[if ENDBLOCK]><![endif]-->    <input type="text" class=" form-control " id="customer_number" placeholder="Customer Number">
+        <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]-->
+    <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]--></div>
+                                </div>
+                            <!--[if ENDBLOCK]><![endif]-->                            <!--[if BLOCK]><![endif]-->                                                                    <div class="col-md-4">
+                                        <div class="form-group">
+    <!--[if BLOCK]><![endif]-->        <label class="form-label" for="status">
+            Onboarding Status
+        </label>
+    <!--[if ENDBLOCK]><![endif]-->    <div>
+        <select class=" form-control  " id="status">
+            <option hidden="">Select a Onboarding Status</option>
+            <!--[if BLOCK]><![endif]-->                <option value="new">
+                    New
+                </option>
+                            <option value="active">
+                    Active
+                </option>
+                            <option value="deactivated">
+                    Deactivated
+                </option>
+            <!--[if ENDBLOCK]><![endif]-->        </select>
+    </div>
+    <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]-->
+    <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]--></div>
+<style>
+    .choices__list--dropdown .choices__item--selectable,
+    .choices__list[aria-expanded] .choices__item--selectable {
+        padding-right: 0 !important;
+    }
+
+    label.mb-0 .form-group {
+        margin-bottom: 0 !important;
+    }
+</style>
+                                    </div>
+                                                            <!--[if ENDBLOCK]><![endif]-->                            <!--[if BLOCK]><![endif]-->                                <!--[if BLOCK]><![endif]-->                                    <div class="col-md-4">
+                                        <div class="form-group">
+    <div class="custom-control custom-checkbox">
+        <input type="checkbox" class="custom-control-input form-control  " id="transcription_enabled">
+        <label class="form-label custom-control-label" for="transcription_enabled">
+            Transcription Enabled
+        </label>
+        <!--[if BLOCK]><![endif]-->            <small id="transcription_enabled_help" class="form-text text-muted">
+                Enabling transcription will automatically add AI generated transcriptions to new videos for this location
+            </small>
+        <!--[if ENDBLOCK]><![endif]-->        <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]-->    </div>
+</div>
+                                    </div>
+                                <!--[if ENDBLOCK]><![endif]-->                            <!--[if ENDBLOCK]><![endif]-->                        </div>
+                    </div>
+                </div>
+        </div>
+            <div class="col-md-12 demo-tab-panel" style="" data-demo-tab-panel="regions" hidden="">
+            <div class="card">
+                        <div class="card-body">
+                            <div class="row">
+                                <div class="col-md-4">
+                                    <div class="form-group">
+    <!--[if BLOCK]><![endif]-->        <label class="form-label" for="brand_id">
+            Brand
+        </label>
+    <!--[if ENDBLOCK]><![endif]-->    <div>
+        <select class=" form-control  " id="brand_id">
+            <option hidden="">Select a Brand</option>
+            <!--[if BLOCK]><![endif]-->                <option value="1">
+                    SwitchON
+                </option>
+            <!--[if ENDBLOCK]><![endif]-->        </select>
+    </div>
+    <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]-->
+    <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]--></div>
+<style>
+    .choices__list--dropdown .choices__item--selectable,
+    .choices__list[aria-expanded] .choices__item--selectable {
+        padding-right: 0 !important;
+    }
+
+    label.mb-0 .form-group {
+        margin-bottom: 0 !important;
+    }
+</style>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <!--[if BLOCK]><![endif]-->                                    <div class="col-md-12">
+                                        <hr>
+                                        <label>Regions</label>
+                                    </div>
+                                    <!--[if BLOCK]><![endif]-->                                        <!--[if BLOCK]><![endif]-->                                            <div class="col-md-2">
+                                                <div class="form-group">
+                                                    <div class="radio">
+                                                        <div class="custom-control custom-checkbox mr-sm-2">
+                                                            <input type="checkbox" class="custom-control-input" id="region_1" value="1">
+                                                            <label class="custom-control-label" for="region_1">
+                                                                Queensland
+                                                            </label>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        <!--[if ENDBLOCK]><![endif]-->                                                                            <!--[if BLOCK]><![endif]-->                                            <div class="col-md-2">
+                                                <div class="form-group">
+                                                    <div class="radio">
+                                                        <div class="custom-control custom-checkbox mr-sm-2">
+                                                            <input type="checkbox" class="custom-control-input" id="region_2" value="2">
+                                                            <label class="custom-control-label" for="region_2">
+                                                                New South Wales
+                                                            </label>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        <!--[if ENDBLOCK]><![endif]-->                                                                            <!--[if BLOCK]><![endif]-->                                            <div class="col-md-2">
+                                                <div class="form-group">
+                                                    <div class="radio">
+                                                        <div class="custom-control custom-checkbox mr-sm-2">
+                                                            <input type="checkbox" class="custom-control-input" id="region_3" value="3">
+                                                            <label class="custom-control-label" for="region_3">
+                                                                Victoria
+                                                            </label>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        <!--[if ENDBLOCK]><![endif]-->                                    <!--[if ENDBLOCK]><![endif]-->                                <!--[if ENDBLOCK]><![endif]-->                            </div>
+                        </div>
+                    </div>
+        </div>
+            <div class="col-md-12 demo-tab-panel" style="" data-demo-tab-panel="customer_page" hidden="">
+            <div class="row">
+                    <div class="col-md-4">
+                        <div class="card">
+                            <div class="card-body">
+                                <div class="row">
+                                    <div class="col-lg-12">
+                                        <div class="row">
+                                            <!--[if BLOCK]><![endif]-->                                                <div class="col-md-6">
+                                                    <div class="form-group">
+                                                        <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]-->                                                        <div class="form-group">
+    <!--[if BLOCK]><![endif]-->        <label class="form-label" for="logo">
+            Logo
+        </label>
+    <!--[if ENDBLOCK]><![endif]-->    <input type="file" class=" form-control " id="logo" placeholder="" accept="image/png,image/gif,image/jpeg,image/webp">
+        <!--[if BLOCK]><![endif]-->            <small id="logo_help" class="form-text text-muted">
+                Logos for the landing page are ideally png or webp format. The logo should be under 500kb in size and can be any resolution.
+            </small>
+        <!--[if ENDBLOCK]><![endif]-->
+    <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]--></div>
+                                                        <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]-->                                                    </div>
+                                                </div>
+                                                <div class="col-md-6">
+                                                    <div class="form-group">
+                                                        <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]-->                                                        <div class="form-group">
+    <!--[if BLOCK]><![endif]-->        <label class="form-label" for="video">
+            Advertisement Video
+        </label>
+    <!--[if ENDBLOCK]><![endif]-->    <input type="file" class=" form-control " id="video" placeholder="" accept="video/mp4,video/x-m4v,video/*">
+        <!--[if BLOCK]><![endif]-->            <small id="video_help" class="form-text text-muted">
+                Videos are ideally in mp4 format and a resolution of 1920px by 1080px. This video is appended to the end of each uploaded video. A video requires an audio track even if the track is silent.
+            </small>
+        <!--[if ENDBLOCK]><![endif]-->
+    <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]--></div>
+                                                        <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]-->                                                    </div>
+                                                </div>
+                                            <!--[if ENDBLOCK]><![endif]-->                                            <div class="col-md-6">
+                                                <div class="form-group">
+    <!--[if BLOCK]><![endif]-->        <label class="form-label" for="settings.body_background_color">
+            Body Background Color*
+        </label>
+    <!--[if ENDBLOCK]><![endif]-->    <input type="color" class=" form-control " id="settings.body_background_color" placeholder="">
+        <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]-->
+    <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]--></div>
+                                            </div>
+                                            <div class="col-md-6">
+                                                <div class="form-group">
+    <!--[if BLOCK]><![endif]-->        <label class="form-label" for="settings.body_color">
+            Body Text Color*
+        </label>
+    <!--[if ENDBLOCK]><![endif]-->    <input type="color" class=" form-control " id="settings.body_color" placeholder="">
+        <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]-->
+    <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]--></div>
+                                            </div>
+                                            <div class="col-md-6">
+                                                <div class="form-group">
+    <!--[if BLOCK]><![endif]-->        <label class="form-label" for="settings.buttons_background_color">
+            Buttons Background Color*
+        </label>
+    <!--[if ENDBLOCK]><![endif]-->    <input type="color" class=" form-control " id="settings.buttons_background_color" placeholder="">
+        <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]-->
+    <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]--></div>
+                                            </div>
+                                            <div class="col-md-6">
+                                                <div class="form-group">
+    <!--[if BLOCK]><![endif]-->        <label class="form-label" for="settings.buttons_text_color">
+            Buttons Text Color*
+        </label>
+    <!--[if ENDBLOCK]><![endif]-->    <input type="color" class=" form-control " id="settings.buttons_text_color" placeholder="">
+        <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]-->
+    <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]--></div>
+                                            </div>
+                                            <div class="col-md-6">
+                                                <div class="form-group">
+    <!--[if BLOCK]><![endif]-->        <label class="form-label" for="settings.buttons_outline_color">
+            Buttons Outline Color*
+        </label>
+    <!--[if ENDBLOCK]><![endif]-->    <input type="color" class=" form-control " id="settings.buttons_outline_color" placeholder="">
+        <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]-->
+    <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]--></div>
+                                            </div>
+                                            <div class="col-md-6">
+                                                <div class="form-group">
+    <!--[if BLOCK]><![endif]-->        <label class="form-label" for="settings.header_color">
+            Header Text Color*
+        </label>
+    <!--[if ENDBLOCK]><![endif]-->    <input type="color" class=" form-control " id="settings.header_color" placeholder="">
+        <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]-->
+    <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]--></div>
+                                            </div>
+                                            <div class="col-md-6">
+                                                <div class="form-group">
+    <!--[if BLOCK]><![endif]-->        <label class="form-label" for="settings.header_background_color">
+            Header Background Color*
+        </label>
+    <!--[if ENDBLOCK]><![endif]-->    <input type="color" class=" form-control " id="settings.header_background_color" placeholder="">
+        <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]-->
+    <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]--></div>
+                                            </div>
+                                            <div class="col-md-6">
+                                                <div class="form-group">
+    <!--[if BLOCK]><![endif]-->        <label class="form-label" for="settings.header_border_thickness">
+            Header Border Thickness*
+        </label>
+    <!--[if ENDBLOCK]><![endif]-->    <input type="number" class=" form-control " id="settings.header_border_thickness" placeholder="">
+        <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]-->
+    <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]--></div>
+                                            </div>
+                                            <div class="col-md-6">
+                                                <div class="form-group">
+    <!--[if BLOCK]><![endif]-->        <label class="form-label" for="settings.header_border_color">
+            Header Border Color*
+        </label>
+    <!--[if ENDBLOCK]><![endif]-->    <input type="color" class=" form-control " id="settings.header_border_color" placeholder="">
+        <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]-->
+    <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]--></div>
+                                            </div>
+
+                                            <div class="col-md-6">
+                                                <div class="form-group">
+    <!--[if BLOCK]><![endif]-->        <label class="form-label" for="settings.footer_color">
+            Footer Color*
+        </label>
+    <!--[if ENDBLOCK]><![endif]-->    <input type="color" class=" form-control " id="settings.footer_color" placeholder="">
+        <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]-->
+    <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]--></div>
+                                            </div>
+                                            <div class="col-md-6">
+                                                <div class="form-group">
+    <!--[if BLOCK]><![endif]-->        <label class="form-label" for="settings.footer_background_color">
+            Footer Background Color*
+        </label>
+    <!--[if ENDBLOCK]><![endif]-->    <input type="color" class=" form-control " id="settings.footer_background_color" placeholder="">
+        <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]-->
+    <!--[if BLOCK]><![endif]--><!--[if ENDBLOCK]><![endif]--></div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-8">
+                        <div class="position-relative h-100">
+                            <div class="demo-embed-placeholder" role="note">External content is not loaded in this static demo.</div>
+                        </div>
+                    </div>
+                </div>
+        </div>
+            <div class="col-md-12 demo-tab-panel" style="" data-demo-tab-panel="email_notifications" hidden="">
+            <div class="row">
+                        <div class="col-md-12">
+                            <div class="card">
+                                <div class="card-header">
+                                    <h3>Video watched &gt;
+                                        15
+                                        times alert
+                                    </h3>
+                                </div>
+                                <div class="card-body">
+                                    <div class="row">
+                                        <div class="col-lg-12">
+                                            <table class="table table-hover table-bordered">
+                                                <!--[if BLOCK]><![endif]-->                                                    <thead>
+                                                        <tr>
+                                                            <th>Name</th>
+                                                            <th>Email</th>
+                                                            <th>Account Type</th>
+                                                        </tr>
+                                                    </thead>
+                                                <!--[if ENDBLOCK]><![endif]-->                                                <tbody>
+                                                    <!--[if BLOCK]><![endif]-->                                                        <tr>
+                                                            <td>
+                                                                <a href="052-account-7-edit.html" target="_blank">
+                                                                    Demo Manager 1
+                                                                </a>
+                                                            </td>
+                                                            <td>
+                                                                demo-user@example.test
+                                                            </td>
+                                                            <td>
+                                                                Portal Access
+                                                            </td>
+                                                        </tr>
+                                                                                                            <tr>
+                                                            <td>
+                                                                <a href="048-account-3-edit.html" target="_blank">
+                                                                    National Manager
+                                                                </a>
+                                                            </td>
+                                                            <td>
+                                                                demo-user@example.test
+                                                            </td>
+                                                            <td>
+                                                                National Manager
+                                                            </td>
+                                                        </tr>
+                                                                                                            <tr>
+                                                            <td>
+                                                                <a href="049-account-4-edit.html" target="_blank">
+                                                                    Region Manager
+                                                                </a>
+                                                            </td>
+                                                            <td>
+                                                                demo-user@example.test
+                                                            </td>
+                                                            <td>
+                                                                Region Manager
+                                                            </td>
+                                                        </tr>
+                                                                                                            <tr>
+                                                            <td>
+                                                                <a href="047-account-2-edit.html" target="_blank">
+                                                                    Admin User
+                                                                </a>
+                                                            </td>
+                                                            <td>
+                                                                demo-user@example.test
+                                                            </td>
+                                                            <td>
+                                                                Superadmin
+                                                            </td>
+                                                        </tr>
+                                                    <!--[if ENDBLOCK]><![endif]-->                                                </tbody>
+                                            </table>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+        </div>
+    <!--[if ENDBLOCK]><![endif]--></div>
+    </form>
+    <!--[if BLOCK]><![endif]-->    <div class="col-md-12">
+        <div class="card mt-2">
+            <div class="card-footer">
+                <button type="submit" form="form-location" class="btn btn-info float-right">
+                    Update
+                </button>
+            </div>
+        </div>
+    </div>
+    <!--[if ENDBLOCK]><![endif]-->    <div>
+    <!--[if BLOCK]><![endif]-->        <div></div>
+    <!--[if ENDBLOCK]><![endif]--></div>
+</div>
+            </div>
+        </div>
+    </main>
+</div>
+
+
+
+
+
+
+
+<script src="../assets/demo.js"></script></body></html>
